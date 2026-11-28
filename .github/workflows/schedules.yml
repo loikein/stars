@@ -1,8 +1,10 @@
 name: update awesome-stars
+env:
+  GITHUB_TOKEN: ${{ secrets.STARRED_TOKEN }}
 on:
   workflow_dispatch:
   schedule:
-  - cron: 30 0 * * *
+  - cron: 17 6 * * *
 jobs:
   awesome-stars:
     name: update awesome-stars
