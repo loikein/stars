@@ -655,6 +655,7 @@
 - [thomaspark/gridgarden](https://github.com/thomaspark/gridgarden) - A game for learning CSS grid layout 🥕
 - [chokcoco/iCSS](https://github.com/chokcoco/iCSS) - 不止于 CSS
 - [inishchith/MeetInTheMiddle](https://github.com/inishchith/MeetInTheMiddle) - 👬 Meet In The Middle
+- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 - [Bloggify/github-calendar](https://github.com/Bloggify/github-calendar) - :bar_chart: Embed your GitHub calendar everywhere.
 - [wshuyi/mindmap2slide](https://github.com/wshuyi/mindmap2slide) - convert Mindnode Mindmap (textbundle format) to reveal.js slides
 - [dutiyesh/devtodo](https://github.com/dutiyesh/devtodo) - 📝 To-do list for Chrome Developer Tools
@@ -949,7 +950,6 @@
 - [Anyway-Design/Leon-Gao-RSS](https://github.com/Anyway-Design/Leon-Gao-RSS) - Leon 的个人 RSS 订阅列表
 - [runjuu/SongLink](https://github.com/runjuu/SongLink) - 🎵 Just a tool that makes sharing and finding music more easily.
 - [philipwalton/flexbugs](https://github.com/philipwalton/flexbugs) - A community-curated list of flexbox issues and cross-browser workarounds for them.
-- [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) - 🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps
 - [sindresorhus/quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) - List of useful Quick Look plugins for developers
 - [semver/semver](https://github.com/semver/semver) - Semantic Versioning Specification
 - [letsvalidate/api](https://github.com/letsvalidate/api) - API that uncovers the technologies used on websites and generates thumbnail from screenshot of website
@@ -1006,11 +1006,11 @@
 
 ## Python 
 
+- [rumpelpalmour757-lgtm/rule-conflict-constitution](https://github.com/rumpelpalmour757-lgtm/rule-conflict-constitution) - 把工作交给 AI 以后什么优先、什么必须如实交代；几份规范打架时怎么定
 - [rulemason/rulemason](https://github.com/rulemason/rulemason) - Make AI-written code read like a human wrote it. 让 AI 写的代码更精简、好读、好调试：一处维护规则，Claude Code、Cursor、Codex、OpenCode 共用，方案和代码前后自动检查。
 - [nagi-studio/skills](https://github.com/nagi-studio/skills) - 《Re:从零开始的AI学习》配套 skills，每个 skill 有一期视频讲为什么。Companion skills for the Bilibili series.
 - [duoduoler-ops/Table-skills](https://github.com/duoduoler-ops/Table-skills) - 自用 AI Skills 合集：项目交接与网页替身，让长任务接续更清楚，让独立重任务交给网页 ChatGPT。
 - [Emmimal/context-engine](https://github.com/Emmimal/context-engine) - A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
-- [dockersamples/sbx-quickstart](https://github.com/dockersamples/sbx-quickstart) - A quickstart for Docker Sandboxes (sbx)
 - [content-hive/content-hive](https://github.com/content-hive/content-hive) - Self-hosted content parser and media downloader for social platforms, powered by plugins.
 - [fang2hou/Plemio](https://github.com/fang2hou/Plemio) - Monospaced 2:1 CJK programming fonts built from IBM Plex
 - [fergusq/yajwiz](https://github.com/fergusq/yajwiz) - Klingon morphological analyzer and other NLP tools
@@ -1272,7 +1272,7 @@
 - [xinnix/glint](https://github.com/xinnix/glint) - Glint — 驻守系统托盘的 GitHub CI 状态仪表盘。菜单栏一眼看全，失败直达 job/step。MIT 开源 · Tauri 2 · macOS 首发
 - [wilsonglasser/oryxis](https://github.com/wilsonglasser/oryxis) - Rust SSH Client & Terminal Emulator with an encrypted vault, SFTP, port forwarding, cloud discovery, and P2P sync. Windows, macOS, Linux.
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff) - Fast, robust, accurate diffing
-- [emmertex/chromaforge](https://github.com/emmertex/chromaforge) - An open-source, clean-room reimplementation of Adobe Lightroom Classic in pure Rust.
+- [emmertex/chromaforge](https://github.com/emmertex/chromaforge) - Raw Photo Management, with the dream to replace Lghtroom Classic, C1, and more.
 - [Miaoyww/NonsPlayer](https://github.com/Miaoyww/NonsPlayer) - Multiple music streaming services & High performance. 跨平台、多音源的音乐播放器
 - [murongg/Tervia](https://github.com/murongg/Tervia) - A native terminal workspace for AI coding, with integrated Git, lightweight editing, and multi-project management.
 - [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Where one person's software lives.
