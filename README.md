@@ -79,6 +79,7 @@
 
 ## C 
 
+- [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
 - [MrsEWE44/mrpbox-android-open](https://github.com/MrsEWE44/mrpbox-android-open) - 
 - [bigcrimping/floppy3.5](https://github.com/bigcrimping/floppy3.5) - A Portable 3.5" Disk WiFi NAS
 - [ammaarreshi/WindowsiOS](https://github.com/ammaarreshi/WindowsiOS) - Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID MMU, UEFI/ACPI/NVMe/xHCI/NetKVM, and Surface Laptop Ultra clamshell UI
@@ -110,6 +111,8 @@
 
 ## C++ 
 
+- [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 - [nachr-x/nnstream](https://github.com/nachr-x/nnstream) - Low-latency Windows → macOS LAN game & desktop streaming — 5K/4K 144Hz, 10-bit HDR, AMD/Intel/NVIDIA hardware encoding.
 - [gabitoesmiapodo/foo_openlyrics_MacOS](https://github.com/gabitoesmiapodo/foo_openlyrics_MacOS) - foo_openlyrics Mac port
@@ -148,6 +151,7 @@
 
 ## CSS 
 
+- [haohailong/LinkTap](https://github.com/haohailong/LinkTap) - LinkTap - Copy any link URL with a customizable modifier-key click. Fast, private, and multilingual.
 - [tomquirk/hugo-brutal](https://github.com/tomquirk/hugo-brutal) - Brutalism-inspired theme for Hugo
 - [lucaorio/obsidian-image-gallery](https://github.com/lucaorio/obsidian-image-gallery) - A zero setup masonry image gallery for Obsidian
 - [madebymany/css-patterns](https://github.com/madebymany/css-patterns) - 
@@ -228,6 +232,7 @@
 ## Dart 
 
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
+- [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [Predidit/Kazumi](https://github.com/Predidit/Kazumi) - 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
 - [0x696c757a696f/lumtub](https://github.com/0x696c757a696f/lumtub) - Cross-platform YouTube client with mpv playback, local recommendations, bilingual subtitles and live danmaku.
 
@@ -259,7 +264,7 @@
 - [XTLS/RealiTLScanner](https://github.com/XTLS/RealiTLScanner) - A TLS server scanner for Reality
 - [Kaiyuan/hugo-panel](https://github.com/Kaiyuan/hugo-panel) - hugo panel
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [mintfog/sniffy](https://github.com/mintfog/sniffy) - 开源跨平台抓包调试工具，支持 HTTPS / WebSocket / gRPC / SSE，断点、Mock、JS 插件与 Headless API · Open-source cross-platform HTTP(S) debugging proxy
 - [funland/foliospace-Library](https://github.com/funland/foliospace-Library) - Your personal digital assent library runs on NAS or Dokcer
 - [omnara-ai/omnara](https://github.com/omnara-ai/omnara) - The open-source managed agent platform. A self-hostable alternative to Claude Managed Agents and OpenAI's Agents API.
@@ -290,6 +295,7 @@
 
 ## HTML 
 
+- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [tjsky/pinyin-annotator](https://github.com/tjsky/pinyin-annotator) - 一键给中文文章加上汉语拼音，生成适合幼儿园至小学低年级儿童的注音读物。
 - [caikaidev/hackertube-cn](https://github.com/caikaidev/hackertube-cn) - 从 V2EX 高互动讨论里挖出的视频与博主清单——网友原话背书、纯外链的静态索引站
 - [vladocar/Sumi.css](https://github.com/vladocar/Sumi.css) - A minimalist, classless-first CSS framework.
@@ -430,6 +436,7 @@
 
 ## JavaScript 
 
+- [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - 🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.
 - [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) - 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘
 - [tcchen2026/VibeOffice](https://github.com/tcchen2026/VibeOffice) - A free office suite that runs in your browser, in the 2000s style. Nothing to install, no account, no server: documents are opened, edited and saved on your own computer.
@@ -935,6 +942,7 @@
 - [KeiKinn/ShadowsocksBio](https://github.com/KeiKinn/ShadowsocksBio) - 记录一下Shadowsocks的前世今生，以及一个简单的教程总结
 - [garychowcmu/daizhigev20](https://github.com/garychowcmu/daizhigev20) - 殆知阁古代文献
 - [github/gitignore](https://github.com/github/gitignore) - A collection of useful .gitignore templates
+- [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) - 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么
 - [Pythonista-Tools/Pythonista-Tools](https://github.com/Pythonista-Tools/Pythonista-Tools) - Gathering code and links to projects specially developed for Pythonista for iOS.
 - [ruanyf/weekly](https://github.com/ruanyf/weekly) - 科技爱好者周刊，每周五发布
 - [tleb/awesome-mastodon](https://github.com/tleb/awesome-mastodon) - Curated list of awesome Mastodon-related stuff!
@@ -1170,7 +1178,6 @@
 - [xbgmsharp/trakt](https://github.com/xbgmsharp/trakt) - Import CSV to Trakt.tv list and Export Trakt.tv list into CSV
 - [d3npa/universe](https://github.com/d3npa/universe) - A minimal unmanaged blog app written in Flask
 - [halcy/Mastodon.py](https://github.com/halcy/Mastodon.py) - Python wrapper for the Mastodon ( https://github.com/mastodon/mastodon/ ) API.
-- [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) - 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么
 - [JadedTuna/gitrepo](https://github.com/JadedTuna/gitrepo) - Lightweight Pythonista utility to easily download repos, releases and gists from GitHub
 - [ywangd/stash](https://github.com/ywangd/stash) - StaSh - Shell for Pythonista
 - [ywangd/pythonista-tools-installer](https://github.com/ywangd/pythonista-tools-installer) - Pythonista script installation made easy
@@ -1278,7 +1285,6 @@
 - [ca-x/starstack](https://github.com/ca-x/starstack) - 一个个人 GitHub Star 仓库的「收藏管理 + 语义检索」工具。
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
-- [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [Feihei/PReferZ](https://github.com/Feihei/PReferZ) - A cross-platform lightweight chalkboard for inspiration, easy to use and no dependency
 - [Acorn2/devnook](https://github.com/Acorn2/devnook) - Local project and dev service manager for macOS. Discover projects, open editors, run services, and inspect ports and logs. Built with Tauri and Rust, with CLI and MCP support.
 - [zuoxinyu/xrose](https://github.com/zuoxinyu/xrose) - Native, cross-platform proxy and mesh client build with GPUI
@@ -1402,6 +1408,7 @@
 
 ## Swift 
 
+- [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
 - [depthsky2016/filewise](https://github.com/depthsky2016/filewise) - Rename files by what is inside them. A free, open-source Hazel alternative for Mac that needs no rules and runs on-device · 按内容自动起名的开源 Mac 文件整理
 - [daqing/danbo-swift-markdown](https://github.com/daqing/danbo-swift-markdown) - A markdown parsing and rendering library for Swift projects
 - [quoid/userscripts](https://github.com/quoid/userscripts) - An open-source userscript manager for Safari
