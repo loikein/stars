@@ -104,6 +104,7 @@
 
 ## C# # 
 
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek
 - [G-Stas/Volumey](https://github.com/G-Stas/Volumey) - A volume mixer for Windows with global hotkeys for every app and device.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX) - ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types t
 - [atonasting/marysue-encoder](https://github.com/atonasting/marysue-encoder) - 把任意文字和玛丽苏体的姓名进行加密转换
@@ -436,6 +437,7 @@
 
 ## JavaScript 
 
+- [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
 - [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - 🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.
 - [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) - 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘
@@ -1276,7 +1278,7 @@
 
 ## Rust 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [ice-a/inkdown](https://github.com/ice-a/inkdown) - 
 - [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - HyScribe: Drop-in WordPress Rust replacement
 - [a1024053774/ohmyzsh-gui](https://github.com/a1024053774/ohmyzsh-gui) - Cross-platform Oh My Zsh configuration and GitHub plugin manager built with Tauri 2
@@ -1516,6 +1518,7 @@
 
 ## TypeScript 
 
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [zguiyang/gloaming-reader](https://github.com/zguiyang/gloaming-reader) - AI-native English reading environment — upload your own EPUB, look up and translate in place, and keep reading with calm contextual AI.
 - [lmn1919/dompdf.js](https://github.com/lmn1919/dompdf.js) - HTML to PDF in the browser — one line of code for selectable, searchable vector PDFs (10,000+ pages). Pure frontend: zero backend, zero runtime deps. TypeScript over a Rust + WebAssembly engine; an ht
 - [gogoapi-dev/gogo-baton](https://github.com/gogoapi-dev/gogo-baton) - Zero-dependency prompt cache guard & baton relay for Claude Code and AI coding agents (0 fetch · 0 telemetry · 0 proxy)
