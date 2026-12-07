@@ -286,6 +286,7 @@
 
 ## agent-skills 
 
+- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [nagi-studio/skills](https://github.com/nagi-studio/skills) - 《Re:从零开始的AI学习》配套 skills，每个 skill 有一期视频讲为什么。Companion skills for the Bilibili series.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [geektao1024/social-media-image-sizes](https://github.com/geektao1024/social-media-image-sizes) - Social media image sizes with safe zones and upload limits: JSON, npm package, agent skill and MCP server. Data CC BY 4.0.
@@ -310,7 +311,7 @@
 
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
 - [Feihei/PReferZ](https://github.com/Feihei/PReferZ) - A cross-platform lightweight chalkboard for inspiration, easy to use and no dependency
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [PapilotAI/papilot](https://github.com/PapilotAI/papilot) - Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.
 
 ## ai-agents 
@@ -346,6 +347,7 @@
 
 ## android 
 
+- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [LeonShannon/developer-toolbox-macos](https://github.com/LeonShannon/developer-toolbox-macos) - 用 Agent 写代码，用工具箱跑真机。Mac 菜单栏打包、安装 Android 和鸿蒙应用，顺手截屏、查日志。日常验证无需常开 IDE，省下常驻内存。
 - [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) - Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, j
 - [Chiiz0/Stateside](https://github.com/Chiiz0/Stateside) - 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)
@@ -534,6 +536,7 @@
 
 ## chrome 
 
+- [haohailong/LinkTap](https://github.com/haohailong/LinkTap) - LinkTap - Copy any link URL with a customizable modifier-key click. Fast, private, and multilingual.
 - [PhaserArray/moodle-tweaks](https://github.com/PhaserArray/moodle-tweaks) - School project. An extension that tweaks my school's Moodle environment, tested using it and https://school.moodledemo.net (versions 3.4 and 3.8.2).
 - [mdolr/survol](https://github.com/mdolr/survol) - A browser extension to preview any link you hover
 - [corbindavenport/noplugin](https://github.com/corbindavenport/noplugin) - Play legacy media in modern browsers without plugins.
@@ -557,6 +560,8 @@
 
 ## chrome-extension 
 
+- [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
+- [haohailong/LinkTap](https://github.com/haohailong/LinkTap) - LinkTap - Copy any link URL with a customizable modifier-key click. Fast, private, and multilingual.
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
 - [setube/github-chinese](https://github.com/setube/github-chinese) - 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）
 - [loethen/captioncat](https://github.com/loethen/captioncat) - A pixel cat that lives on your YouTube captions and keeps you company through the long listens. Chrome extension with a paper caption skin, hover translation and word saving.
@@ -589,6 +594,7 @@
 
 ## claude-code 
 
+- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [Ontos-AI/knowhere](https://github.com/Ontos-AI/knowhere) - Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.
 - [rulemason/rulemason](https://github.com/rulemason/rulemason) - Make AI-written code read like a human wrote it. 让 AI 写的代码更精简、好读、好调试：一处维护规则，Claude Code、Cursor、Codex、OpenCode 共用，方案和代码前后自动检查。
 - [nagi-studio/skills](https://github.com/nagi-studio/skills) - 《Re:从零开始的AI学习》配套 skills，每个 skill 有一期视频讲为什么。Companion skills for the Bilibili series.
@@ -610,6 +616,7 @@
 
 ## cli 
 
+- [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
 - [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
 - [t8y2/dbx](https://github.com/t8y2/dbx) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 
@@ -708,6 +715,8 @@
 
 ## cpp 
 
+- [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [Qv2ray/Qv2ray](https://github.com/Qv2ray/Qv2ray) - :star: Linux / Windows / macOS 跨平台 V2Ray 客户端 | 支持 VMess / VLESS / SSR / Trojan / Trojan-Go / NaiveProxy / HTTP / HTTPS / SOCKS5 | 使用 C++ / Qt 开发 | 可拓展插件式设计 :star:
 - [hoffstadt/DearPyGui](https://github.com/hoffstadt/DearPyGui) - Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with minimal dependencies
 - [szcf-weiya/ESL-CN](https://github.com/szcf-weiya/ESL-CN) - The Elements of Statistical Learning (ESL)的中文翻译、代码实现及其习题解答。
@@ -726,6 +735,7 @@
 
 ## csharp 
 
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek
 - [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX) - ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types t
 
@@ -856,7 +866,7 @@
 - [Acorn2/devnook](https://github.com/Acorn2/devnook) - Local project and dev service manager for macOS. Discover projects, open editors, run services, and inspect ports and logs. Built with Tauri and Rust, with CLI and MCP support.
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
 - [xinnix/glint](https://github.com/xinnix/glint) - Glint — 驻守系统托盘的 GitHub CI 状态仪表盘。菜单栏一眼看全，失败直达 job/step。MIT 开源 · Tauri 2 · macOS 首发
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [flyhero/antumi](https://github.com/flyhero/antumi) - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
 - [murongg/Tervia](https://github.com/murongg/Tervia) - A native terminal workspace for AI coding, with integrated Git, lightweight editing, and multi-project management.
 - [koalaman/shellcheck](https://github.com/koalaman/shellcheck) - ShellCheck, a static analysis tool for shell scripts
@@ -1186,7 +1196,7 @@
 
 - [2fa0/snapover](https://github.com/2fa0/snapover) - One clipboard across Mac and Windows — text, images, files and folders over an encrypted direct link. No account, no cloud.
 - [foursmith/vl](https://github.com/foursmith/vl) - Read code, review Git diffs, and make quick edits right in your terminal, just like in VS Code.
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [casnode/casnode](https://github.com/casnode/casnode) - Open-source forum with the look and features of Discourse, built with Go, Next.js and Casdoor SSO. Works with MySQL, PostgreSQL, SQLite and SQL Server
 - [imfing/hextra](https://github.com/imfing/hextra) - 🔯 Modern, batteries-included Hugo theme for creating beautiful doc, blog and static websites
 - [benbusby/farside](https://github.com/benbusby/farside) - A smart redirecting gateway for various frontend services
@@ -1291,7 +1301,7 @@
 
 ## html 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [pdf2htmlEX/pdf2htmlEX](https://github.com/pdf2htmlEX/pdf2htmlEX) - Convert PDF to HTML without losing text or format.
 - [KosmosisDire/obsidian-webpage-export](https://github.com/KosmosisDire/obsidian-webpage-export) - Export html from single files, canvas pages, or whole vaults. Direct access to the exported HTML files allows you to publish your digital garden anywhere. Focuses on flexibility, features, and style p
 - [olety/epwing2kindle](https://github.com/olety/epwing2kindle) - Converting EPWING dictionaries into something you can actually use (mobi)
@@ -1357,6 +1367,7 @@
 
 ## ios 
 
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser) - A Gecko-based web browser for iOS 13+.
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
 - [Predidit/Kazumi](https://github.com/Predidit/Kazumi) - 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
@@ -1572,7 +1583,7 @@
 
 ## latex 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [kevinraymond/florilegium](https://github.com/kevinraymond/florilegium) - Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.
 - [PapilotAI/papilot](https://github.com/PapilotAI/papilot) - Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.
 - [yamlresume/yamlresume](https://github.com/yamlresume/yamlresume) - Resumes as code in YAML, brought to you with ❤️ by PPResume.
@@ -1609,6 +1620,7 @@
 
 ## linux 
 
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
 - [crossswift/crossswift](https://github.com/crossswift/crossswift) - SwiftUI-shaped declarative API over nativeapi's native Windows/Linux views. Unofficial; not affiliated with Apple.
 - [DuskXi/SpaceKnife](https://github.com/DuskXi/SpaceKnife) - 现代化的跨平台硬盘占用分析工具，实时树图 · A modern cross-platform disk usage analyzer with a live treemap
@@ -1654,12 +1666,12 @@
 
 ## llm 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [poco-ai/Agentero](https://github.com/poco-ai/Agentero) - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
 - [Emmimal/context-engine](https://github.com/Emmimal/context-engine) - A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
 - [halfrost/Halfrost-Field](https://github.com/halfrost/Halfrost-Field) - ✍🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记
 
@@ -1673,7 +1685,7 @@
 
 ## lua 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [kevinraymond/florilegium](https://github.com/kevinraymond/florilegium) - Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.
 - [dense-analysis/ale](https://github.com/dense-analysis/ale) - Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support
 - [chaneyzorn/dotfiles](https://github.com/chaneyzorn/dotfiles) - My configuration files managed with GNU Stow
@@ -1710,6 +1722,9 @@
 
 ## macos 
 
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
+- [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [depthsky2016/shotbox](https://github.com/depthsky2016/shotbox) - Screenshots you can find again by any word in them. A free, open-source Mac menu bar app with on-device OCR · Mac 菜单栏截图工具：截图后在本机识别文字，记得一个词就能搜回原图
 - [depthsky2016/filewise](https://github.com/depthsky2016/filewise) - Rename files by what is inside them. A free, open-source Hazel alternative for Mac that needs no rules and runs on-device · 按内容自动起名的开源 Mac 文件整理
 - [2fa0/snapover](https://github.com/2fa0/snapover) - One clipboard across Mac and Windows — text, images, files and folders over an encrypted direct link. No account, no cloud.
@@ -1832,8 +1847,9 @@
 
 ## markdown 
 
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [dofy/learning-vim](https://github.com/dofy/learning-vim) - Interactive, offline-ready Vim course with side-by-side lessons and hands-on practice.
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [daqing/danbo-swift-markdown](https://github.com/daqing/danbo-swift-markdown) - A markdown parsing and rendering library for Swift projects
 - [tenglvjun/mktero](https://github.com/tenglvjun/mktero) - Turn Zotero PDFs into source-linked Markdown. The default conversion uses your Mktero account.
 - [yamlresume/yamlresume](https://github.com/yamlresume/yamlresume) - Resumes as code in YAML, brought to you with ❤️ by PPResume.
@@ -1907,6 +1923,7 @@
 
 ## mcp 
 
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [depthsky2016/shotbox](https://github.com/depthsky2016/shotbox) - Screenshots you can find again by any word in them. A free, open-source Mac menu bar app with on-device OCR · Mac 菜单栏截图工具：截图后在本机识别文字，记得一个词就能搜回原图
 - [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
 - [poco-ai/Agentero](https://github.com/poco-ai/Agentero) - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
@@ -1920,6 +1937,7 @@
 
 ## mcp-server 
 
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
 - [Acorn2/devnook](https://github.com/Acorn2/devnook) - Local project and dev service manager for macOS. Discover projects, open editors, run services, and inspect ports and logs. Built with Tauri and Rust, with CLI and MCP support.
 - [geektao1024/social-media-image-sizes](https://github.com/geektao1024/social-media-image-sizes) - Social media image sizes with safe zones and upload limits: JSON, npm package, agent skill and MCP server. Data CC BY 4.0.
@@ -2068,6 +2086,7 @@
 
 ## open-source 
 
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
 - [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) - Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, j
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
@@ -2099,6 +2118,7 @@
 
 ## operating-system 
 
+- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [wolverinn/Waking-Up](https://github.com/wolverinn/Waking-Up) - 计算机基础（计算机网络/操作系统/数据库/Git...）面试问题全面总结，包含详细的follow-up question以及答案；全部采用【问题+追问+答案】的形式，即拿即用，直击互联网大厂面试；可用于模拟面试、面试前复习、短期内快速备战面试...
 
 ## osint 
@@ -2108,6 +2128,8 @@
 
 ## others 
 
+- [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
+- [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
 - [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 - [ice-a/inkdown](https://github.com/ice-a/inkdown) - 
@@ -3054,7 +3076,7 @@
 
 ## rag 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [poco-ai/Agentero](https://github.com/poco-ai/Agentero) - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
 - [Emmimal/context-engine](https://github.com/Emmimal/context-engine) - A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
 
@@ -3150,7 +3172,8 @@
 
 ## rust 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - HyScribe: Drop-in WordPress Rust replacement
 - [dofy/DBDock](https://github.com/dofy/DBDock) - Database client for MySQL, PostgreSQL, SQLite, Redis, MongoDB and Cloudflare D1, with SSH built in
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
@@ -3273,6 +3296,7 @@
 
 ## sqlite 
 
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [dofy/DBDock](https://github.com/dofy/DBDock) - Database client for MySQL, PostgreSQL, SQLite, Redis, MongoDB and Cloudflare D1, with SSH built in
 - [t8y2/dbx](https://github.com/t8y2/dbx) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 
 - [casnode/casnode](https://github.com/casnode/casnode) - Open-source forum with the look and features of Discourse, built with Go, Next.js and Casdoor SSO. Works with MySQL, PostgreSQL, SQLite and SQL Server
@@ -3313,6 +3337,8 @@
 
 ## swift 
 
+- [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [depthsky2016/filewise](https://github.com/depthsky2016/filewise) - Rename files by what is inside them. A free, open-source Hazel alternative for Mac that needs no rules and runs on-device · 按内容自动起名的开源 Mac 文件整理
 - [daqing/danbo-swift-markdown](https://github.com/daqing/danbo-swift-markdown) - A markdown parsing and rendering library for Swift projects
 - [quoid/userscripts](https://github.com/quoid/userscripts) - An open-source userscript manager for Safari
@@ -3349,6 +3375,8 @@
 
 ## swiftui 
 
+- [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
+- [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
 - [depthsky2016/filewise](https://github.com/depthsky2016/filewise) - Rename files by what is inside them. A free, open-source Hazel alternative for Mac that needs no rules and runs on-device · 按内容自动起名的开源 Mac 文件整理
 - [daqing/danbo-swift-markdown](https://github.com/daqing/danbo-swift-markdown) - A markdown parsing and rendering library for Swift projects
 - [crossswift/crossswift](https://github.com/crossswift/crossswift) - SwiftUI-shaped declarative API over nativeapi's native Windows/Linux views. Unofficial; not affiliated with Apple.
@@ -3410,7 +3438,7 @@
 ## terminal 
 
 - [daxiangme/ShellAX](https://github.com/daxiangme/ShellAX) - Cross-platform SSH terminal with SFTP, SQL databases (including Dameng), Redis, Docker, and AI controls. 跨平台 SSH 终端，集成 SFTP、数据库（含达梦）、Redis、Docker 与 AI 管控。
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [wilsonglasser/oryxis](https://github.com/wilsonglasser/oryxis) - Rust SSH Client & Terminal Emulator with an encrypted vault, SFTP, port forwarding, cloud discovery, and P2P sync. Windows, macOS, Linux.
 - [murongg/Tervia](https://github.com/murongg/Tervia) - A native terminal workspace for AI coding, with integrated Git, lightweight editing, and multi-project management.
 - [asciinema/asciinema](https://github.com/asciinema/asciinema) - Terminal session recorder, streamer and player 📹
@@ -3445,7 +3473,7 @@
 ## tui 
 
 - [foursmith/vl](https://github.com/foursmith/vl) - Read code, review Git diffs, and make quick edits right in your terminal, just like in VS Code.
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [Textualize/rich](https://github.com/Textualize/rich) - Rich is a Python library for rich text and beautiful formatting in the terminal.
 
 ## twitter 
@@ -3512,6 +3540,7 @@
 
 ## userscript 
 
+- [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [quoid/userscripts](https://github.com/quoid/userscripts) - An open-source userscript manager for Safari
 - [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) - 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘
 - [Coxxs/twOpenOriginalImage](https://github.com/Coxxs/twOpenOriginalImage) - 
@@ -3652,6 +3681,8 @@
 
 ## windows 
 
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [2fa0/snapover](https://github.com/2fa0/snapover) - One clipboard across Mac and Windows — text, images, files and folders over an encrypted direct link. No account, no cloud.
 - [nachr-x/nnstream](https://github.com/nachr-x/nnstream) - Low-latency Windows → macOS LAN game & desktop streaming — 5K/4K 144Hz, 10-bit HDR, AMD/Intel/NVIDIA hardware encoding.
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
@@ -3695,7 +3726,7 @@
 
 ## workflow 
 
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Shift + Tab Go Team Mode: a team of small models, frontier results.
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [actionsflow/actionsflow](https://github.com/actionsflow/actionsflow) - The free Zapier/IFTTT alternative for developers to automate your workflows based on Github actions
 - [petervanderdoes/gitflow-avh](https://github.com/petervanderdoes/gitflow-avh) - AVH Edition of the git extensions to provide high-level repository operations for Vincent Driessen's branching model
 
