@@ -437,6 +437,7 @@
 
 ## JavaScript 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
 - [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - 🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.
@@ -1035,7 +1036,6 @@
 - [content-hive/content-hive](https://github.com/content-hive/content-hive) - Self-hosted content parser and media downloader for social platforms, powered by plugins.
 - [fang2hou/Plemio](https://github.com/fang2hou/Plemio) - Monospaced 2:1 CJK programming fonts built from IBM Plex
 - [fergusq/yajwiz](https://github.com/fergusq/yajwiz) - Klingon morphological analyzer and other NLP tools
-- [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [mscroggs/zines](https://github.com/mscroggs/zines) - 
 - [someone-eng/ThreeKingdomMeme](https://github.com/someone-eng/ThreeKingdomMeme) - 新三国语录大师 — 用2010版新三国台词回应一切的AI嘴替skill，支持 Claude Code / Codex / Gemini / OpenCode
 - [HaujetZhao/CapsWriter-Offline](https://github.com/HaujetZhao/CapsWriter-Offline) - PC 端语音输入工具，离线识别，高准确率、低延迟，支持热词、LLM润色。按住CapsLock或鼠标侧键X2说话，松开自动上屏。
@@ -1467,7 +1467,7 @@
 - [fphilipe/PageExtender.app](https://github.com/fphilipe/PageExtender.app) - Safari extension that injects custom CSS and JS files based on page host.
 - [cormiertyshawn895/Retroactive](https://github.com/cormiertyshawn895/Retroactive) - Run Aperture, iPhoto, and iTunes on macOS Golden Gate, macOS Tahoe, macOS Sequoia, macOS Sonoma, macOS Ventura, macOS Monterey, macOS Big Sur, and macOS Catalina. Xcode 11.7 on macOS Mojave. Final Cut
 - [Kyome22/GitGrass](https://github.com/Kyome22/GitGrass) - GitHub Contributions Checker on the mac menubar.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [thompsonate/Shifty](https://github.com/thompsonate/Shifty) - ☀️ A macOS menu bar app that gives you more control over Night Shift.
 - [mohamed-arradi/AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac) - Your AirPods Battery levels at your status bar | MacOS | Widget
 - [taggon/highlight](https://github.com/taggon/highlight) - Rich featured syntax highlighter for Keynote slides.
