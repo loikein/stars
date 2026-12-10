@@ -37,7 +37,6 @@
 - [chrome-extension](#chrome-extension)
 - [claude](#claude)
 - [claude-code](#claude-code)
-- [claude-skills](#claude-skills)
 - [cli](#cli)
 - [clojure](#clojure)
 - [cloud](#cloud)
@@ -143,7 +142,9 @@
 - [language](#language)
 - [languages](#languages)
 - [laravel](#laravel)
+- [large-language-models](#large-language-models)
 - [latex](#latex)
+- [learn-to-code](#learn-to-code)
 - [learning](#learning)
 - [library](#library)
 - [linux](#linux)
@@ -223,6 +224,7 @@
 - [rust](#rust)
 - [sass](#sass)
 - [scala](#scala)
+- [science](#science)
 - [security](#security)
 - [self-hosted](#self-hosted)
 - [server](#server)
@@ -288,7 +290,6 @@
 
 - [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [nagi-studio/skills](https://github.com/nagi-studio/skills) - 《Re:从零开始的AI学习》配套 skills，每个 skill 有一期视频讲为什么。Companion skills for the Bilibili series.
-- [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [geektao1024/social-media-image-sizes](https://github.com/geektao1024/social-media-image-sizes) - Social media image sizes with safe zones and upload limits: JSON, npm package, agent skill and MCP server. Data CC BY 4.0.
 
 ## agents 
@@ -299,6 +300,7 @@
 
 ## ai 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [zguiyang/gloaming-reader](https://github.com/zguiyang/gloaming-reader) - AI-native English reading environment — upload your own EPUB, look up and translate in place, and keep reading with calm contextual AI.
 - [t8y2/dbx](https://github.com/t8y2/dbx) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
@@ -334,6 +336,7 @@
 
 ## algorithms 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) - Crack LeetCode, not only how, but also why.
 - [halfrost/Halfrost-Field](https://github.com/halfrost/Halfrost-Field) - ✍🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记
 
@@ -347,6 +350,7 @@
 
 ## android 
 
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [LeonShannon/developer-toolbox-macos](https://github.com/LeonShannon/developer-toolbox-macos) - 用 Agent 写代码，用工具箱跑真机。Mac 菜单栏打包、安装 Android 和鸿蒙应用，顺手截屏、查日志。日常验证无需常开 IDE，省下常驻内存。
 - [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) - Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, j
@@ -422,7 +426,7 @@
 - [priyank-vaghela/Awesome-Bookmarklets](https://github.com/priyank-vaghela/Awesome-Bookmarklets) - A curated collection of awesome bookmarklets! 🚀
 - [ashfinal/awesome-hammerspoon](https://github.com/ashfinal/awesome-hammerspoon) - awesome configuration for Hammerspoon.
 - [ariya/phantomjs](https://github.com/ariya/phantomjs) - Scriptable Headless Browser
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [microsoft/playwright](https://github.com/microsoft/playwright) - Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 - [suliveevil/My-AppleScript](https://github.com/suliveevil/My-AppleScript) - My AppleScript Scripts
 - [letsvalidate/api](https://github.com/letsvalidate/api) - API that uncovers the technologies used on websites and generates thumbnail from screenshot of website
@@ -529,6 +533,7 @@
 
 ## chatgpt 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [Chiiz0/Stateside](https://github.com/Chiiz0/Stateside) - 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)
 - [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) - 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是
 - [Voine/ChatWaifu_Mobile](https://github.com/Voine/ChatWaifu_Mobile) - 移动版二次元 AI 老婆聊天器
@@ -589,6 +594,7 @@
 
 ## claude 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
 - [Chiiz0/Stateside](https://github.com/Chiiz0/Stateside) - 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)
 
@@ -599,7 +605,6 @@
 - [rulemason/rulemason](https://github.com/rulemason/rulemason) - Make AI-written code read like a human wrote it. 让 AI 写的代码更精简、好读、好调试：一处维护规则，Claude Code、Cursor、Codex、OpenCode 共用，方案和代码前后自动检查。
 - [nagi-studio/skills](https://github.com/nagi-studio/skills) - 《Re:从零开始的AI学习》配套 skills，每个 skill 有一期视频讲为什么。Companion skills for the Bilibili series.
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
-- [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
 - [someone-eng/ThreeKingdomMeme](https://github.com/someone-eng/ThreeKingdomMeme) - 新三国语录大师 — 用2010版新三国台词回应一切的AI嘴替skill，支持 Claude Code / Codex / Gemini / OpenCode
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
@@ -609,10 +614,6 @@
 - [flyhero/antumi](https://github.com/flyhero/antumi) - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
 - [murongg/Tervia](https://github.com/murongg/Tervia) - A native terminal workspace for AI coding, with integrated Git, lightweight editing, and multi-project management.
 - [jacklandrin/OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - 👑 The all-in-one macOS menu bar companion: customizable controls, system monitor, AI Agent, Shortcuts, widgets, remote control, and more.
-
-## claude-skills 
-
-- [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 
 ## cli 
 
@@ -684,6 +685,7 @@
 
 ## computer-science 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [HarryDulaney/intro-to-java-programming](https://github.com/HarryDulaney/intro-to-java-programming) - Solutions to Introduction to Java Programming by Y. Daniel Liang. 10th Edition
 - [Future-Scholars/paperlib](https://github.com/Future-Scholars/paperlib) - An open-source academic paper management tool.
 - [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) - Crack LeetCode, not only how, but also why.
@@ -876,7 +878,7 @@
 - [Pictarine/macos-snippets](https://github.com/Pictarine/macos-snippets) - Snip is a lightweight snippets manager app for macOS
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards.
 - [subethaedit/SubEthaEdit](https://github.com/subethaedit/SubEthaEdit) - General purpose plain text editor for macOS. Widely known for its live collaboration feature.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [BoostIO/BoostNote-App](https://github.com/BoostIO/BoostNote-App) - Boost Note is a document driven project management tool that maximizes remote DevOps team velocity.
 - [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) - 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.
 - [dutiyesh/devtodo](https://github.com/dutiyesh/devtodo) - 📝 To-do list for Chrome Developer Tools
@@ -957,6 +959,7 @@
 
 ## education 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) - 24 Lessons, 12 Weeks, Get Started as a Web Developer
 - [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
 - [processing/p5.js](https://github.com/processing/p5.js) - p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processin
@@ -964,6 +967,7 @@
 
 ## electron 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [Toinane/colorpicker](https://github.com/Toinane/colorpicker) - Your powerful toolkit for mastering colors.
 - [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时
 - [PapilotAI/papilot](https://github.com/PapilotAI/papilot) - Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.
@@ -991,7 +995,7 @@
 - [sunzongzheng/music](https://github.com/sunzongzheng/music) - electron跨平台音乐播放器；可搜网易云、QQ音乐、虾米音乐；支持QQ、微博、Github登录，云歌单; 支持一键导入音乐平台歌单
 - [hovancik/stretchly](https://github.com/hovancik/stretchly) - The break time reminder app
 - [ilime/Petal](https://github.com/ilime/Petal) - 🌺 Douban.FM Client With Extra - - - 一个简洁的豆瓣FM客户端。
-- [mobailabs/gitnote](https://github.com/mobailabs/gitnote) - A modern note taking app based on GIT that does not require a local GIT environment.
+- [wovisen/gitnote](https://github.com/wovisen/gitnote) - A modern note taking app based on GIT that does not require a local GIT environment.
 - [devhubapp/devhub](https://github.com/devhubapp/devhub) - TweetDeck for GitHub - Filter Issues, Activities & Notifications - Web, Mobile & Desktop with 99% code sharing between them
 - [SkrewEverything/Command-Cache](https://github.com/SkrewEverything/Command-Cache) - GUI program that logs a detailed history of executed terminal commands for easier access.
 - [cerebroapp/cerebro](https://github.com/cerebroapp/cerebro) - 🔵 Cerebro is an open-source launcher to improve your productivity and efficiency
@@ -1152,7 +1156,7 @@
 - [github/gitignore](https://github.com/github/gitignore) - A collection of useful .gitignore templates
 - [Gazler/githug](https://github.com/Gazler/githug) - Git your game on!
 - [mislav/hub](https://github.com/mislav/hub) - A command-line tool that makes git easier to use with GitHub.
-- [mobailabs/gitnote](https://github.com/mobailabs/gitnote) - A modern note taking app based on GIT that does not require a local GIT environment.
+- [wovisen/gitnote](https://github.com/wovisen/gitnote) - A modern note taking app based on GIT that does not require a local GIT environment.
 - [zhongyi-tong/git-recipes](https://github.com/zhongyi-tong/git-recipes) - 🥡 Git recipes in Chinese by Zhongyi Tong. 高质量的Git中文教程.
 
 ## github 
@@ -1221,6 +1225,7 @@
 
 ## gui 
 
+- [a1024053774/ohmyzsh-gui](https://github.com/a1024053774/ohmyzsh-gui) - Cross-platform Oh My Zsh configuration and GitHub plugin manager built with Tauri 2
 - [t8y2/dbx](https://github.com/t8y2/dbx) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 
 - [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:
 - [hoffstadt/DearPyGui](https://github.com/hoffstadt/DearPyGui) - Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with minimal dependencies
@@ -1367,6 +1372,7 @@
 
 ## ios 
 
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser) - A Gecko-based web browser for iOS 13+.
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
@@ -1581,6 +1587,10 @@
 - [tighten/jigsaw](https://github.com/tighten/jigsaw) - Simple static sites with Laravel’s Blade.
 - [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack) - NOW MANAGED ON CODEBERG
 
+## large-language-models 
+
+- [Emmimal/context-engine](https://github.com/Emmimal/context-engine) - A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
+
 ## latex 
 
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
@@ -1603,8 +1613,13 @@
 - [xiaohanyu/awesome-tikz](https://github.com/xiaohanyu/awesome-tikz) - A curated list of awesome TikZ documentations, libraries and resources
 - [pzhaonet/bookdownplus](https://github.com/pzhaonet/bookdownplus) - The easiest way to use R package bookdown for  writing varied types of books and documents
 
+## learn-to-code 
+
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+
 ## learning 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [antontarasenko/awesome-economics](https://github.com/antontarasenko/awesome-economics) - A curated collection of links for economists
 - [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) - 24 Lessons, 12 Weeks, Get Started as a Web Developer
 - [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
@@ -1669,7 +1684,6 @@
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [poco-ai/Agentero](https://github.com/poco-ai/Agentero) - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
 - [Emmimal/context-engine](https://github.com/Emmimal/context-engine) - A pure-Python context management layer for LLM systems — retrieval, re-ranking, memory decay, and token-budget enforcement in one pipeline.
-- [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) - STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
 - [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
@@ -1722,6 +1736,7 @@
 
 ## macos 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
@@ -1799,7 +1814,7 @@
 - [subethaedit/SubEthaEdit](https://github.com/subethaedit/SubEthaEdit) - General purpose plain text editor for macOS. Widely known for its live collaboration feature.
 - [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) - Your One-Stop Publication Workbench
 - [Kyome22/GitGrass](https://github.com/Kyome22/GitGrass) - GitHub Contributions Checker on the mac menubar.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [heysaik/Wonderful-Tools-Screensaver](https://github.com/heysaik/Wonderful-Tools-Screensaver) - A screensaver for macOS based on Apple's September Event 2019 opening video- Wonderful Tools
 - [seemoo-lab/opendrop](https://github.com/seemoo-lab/opendrop) - An open Apple AirDrop implementation written in Python
 - [thompsonate/Shifty](https://github.com/thompsonate/Shifty) - ☀️ A macOS menu bar app that gives you more control over Night Shift.
@@ -2086,6 +2101,7 @@
 
 ## open-source 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
 - [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) - Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, j
@@ -2128,12 +2144,12 @@
 
 ## others 
 
+- [rfjakob/cshatag](https://github.com/rfjakob/cshatag) - Detect silent data corruption under Linux using sha256 stored in extended attributes
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
 - [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
 - [ice-a/inkdown](https://github.com/ice-a/inkdown) - 
-- [a1024053774/ohmyzsh-gui](https://github.com/a1024053774/ohmyzsh-gui) - Cross-platform Oh My Zsh configuration and GitHub plugin manager built with Tauri 2
 - [HD838A/claude-code-config](https://github.com/HD838A/claude-code-config) - Claude Code statusline & dopamine theme config — 常驻显示最近一条消息、可读的 git 状态徽章、light/dark 自动切换
 - [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview
 - [My-Search/ZJPanel](https://github.com/My-Search/ZJPanel) - ZJ Nginx Linux运维面板
@@ -2425,7 +2441,6 @@
 - [zehfernandes/pliim](https://github.com/zehfernandes/pliim) - One click and be ready to go up on stage and shine!
 - [octplane/firefox-bookmark-to-disk](https://github.com/octplane/firefox-bookmark-to-disk) - Alfred Workflow + FF Webextension + FF Native App Manifest + Python App to save your bookmarks as they are updated
 - [GordStephen/makesite](https://github.com/GordStephen/makesite) - A minimal makefile template for generating a static website
-- [davep3rrett/makefile-static-blog](https://github.com/davep3rrett/makefile-static-blog) - New version of my programming blog which uses a bespoke static site generator (a Makefile)
 - [googlefonts/science-gothic](https://github.com/googlefonts/science-gothic) - Science Gothic, a libre variable font
 - [jesstelford/cloverfield-build-make](https://github.com/jesstelford/cloverfield-build-make) - Example using Makefile for cloverfield
 - [mixu/markdown-styles](https://github.com/mixu/markdown-styles) - Markdown to static HTML generator and multiple CSS themes for Markdown
@@ -2941,13 +2956,14 @@
 - [bryanph/GeistMap](https://github.com/bryanph/GeistMap) - An experimental personal knowledge base with a focus on connections
 - [ashfinal/awesome-hammerspoon](https://github.com/ashfinal/awesome-hammerspoon) - awesome configuration for Hammerspoon.
 - [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) - Your One-Stop Publication Workbench
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [wulkano/Kap](https://github.com/wulkano/Kap) - An open-source screen recorder built with web technology
 - [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) - The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.
 - [johnste/finicky](https://github.com/johnste/finicky) - A macOS app for customizing which browser to start
 
 ## programming 
 
+- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
 - [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) - :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim.
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
@@ -3175,6 +3191,7 @@
 - [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - HyScribe: Drop-in WordPress Rust replacement
+- [a1024053774/ohmyzsh-gui](https://github.com/a1024053774/ohmyzsh-gui) - Cross-platform Oh My Zsh configuration and GitHub plugin manager built with Tauri 2
 - [dofy/DBDock](https://github.com/dofy/DBDock) - Database client for MySQL, PostgreSQL, SQLite, Redis, MongoDB and Cloudflare D1, with SSH built in
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
@@ -3214,6 +3231,13 @@
 ## scala 
 
 - [spark-notebook/spark-notebook](https://github.com/spark-notebook/spark-notebook) - Interactive and Reactive Data Science using Scala and Spark.
+
+## science 
+
+- [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
+- [Future-Scholars/paperlib](https://github.com/Future-Scholars/paperlib) - An open-source academic paper management tool.
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) - :memo: An awesome Data Science repository to learn and apply for real world problems.
+- [Stellarium/stellarium](https://github.com/Stellarium/stellarium) - Stellarium is a free GPL software which renders realistic skies in real time with OpenGL. It is available for Linux/Unix, Windows, macOS and Haiku. With Stellarium, you really see what you can see wit
 
 ## security 
 
@@ -3359,7 +3383,7 @@
 - [kofigumbs/multi](https://github.com/kofigumbs/multi) - Create custom, lightweight macOS apps from websites
 - [NathanFlurry/VisualProgrammingLanguage](https://github.com/NathanFlurry/VisualProgrammingLanguage) - Visual programming language written in Swift that assembles to executable Swift code.
 - [Kyome22/GitGrass](https://github.com/Kyome22/GitGrass) - GitHub Contributions Checker on the mac menubar.
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [heysaik/Wonderful-Tools-Screensaver](https://github.com/heysaik/Wonderful-Tools-Screensaver) - A screensaver for macOS based on Apple's September Event 2019 opening video- Wonderful Tools
 - [mohamed-arradi/AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac) - Your AirPods Battery levels at your status bar | MacOS | Widget
 - [xzzz9097/Muse](https://github.com/xzzz9097/Muse) - An open-source Spotify controller with TouchBar support
@@ -3390,7 +3414,7 @@
 - [gao-sun/eul](https://github.com/gao-sun/eul) - 🖥️ macOS status monitoring app written in SwiftUI.
 - [Cay-Zhang/RSSBud](https://github.com/Cay-Zhang/RSSBud) - An RSS feed discovery app for iOS/macOS that works particularly well with RSSHub, a popular feed generation service. Available on the App Store.
 - [Pictarine/macos-snippets](https://github.com/Pictarine/macos-snippets) - Snip is a lightweight snippets manager app for macOS
-- [tanin47/tip](https://github.com/tanin47/tip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [mohamed-arradi/AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac) - Your AirPods Battery levels at your status bar | MacOS | Widget
 
 ## symfony 
@@ -3757,6 +3781,7 @@
 
 ## zsh 
 
+- [a1024053774/ohmyzsh-gui](https://github.com/a1024053774/ohmyzsh-gui) - Cross-platform Oh My Zsh configuration and GitHub plugin manager built with Tauri 2
 - [relastle/pmy](https://github.com/relastle/pmy) - :rocket: General purpose context-aware zsh completion engine powered by fuzzy finder.
 - [zpm-zsh/zpm](https://github.com/zpm-zsh/zpm) - Zpm— Zsh Plugin Manager
 - [kazhala/dotbare](https://github.com/kazhala/dotbare) - Manage dotfiles and any git directories interactively with fzf
