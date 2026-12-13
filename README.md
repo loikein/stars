@@ -19,7 +19,6 @@
 - [Dart](#dart)
 - [Dockerfile](#dockerfile)
 - [Emacs Lisp](#emacs-lisp)
-- [Fluent](#fluent)
 - [GDB](#gdb)
 - [Go](#go)
 - [HTML](#html)
@@ -247,10 +246,6 @@
 
 - [qjcg/awesome-typst](https://github.com/qjcg/awesome-typst) - Awesome Typst Links
 - [jrblevin/markdown-mode](https://github.com/jrblevin/markdown-mode) - Emacs Markdown Mode
-
-## Fluent 
-
-- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 
 ## GDB 
 
@@ -599,7 +594,7 @@
 - [alyssaxuu/animockup](https://github.com/alyssaxuu/animockup) - Create animated mockups in the browser 🔥
 - [astrit/css.gg](https://github.com/astrit/css.gg) - 700+ Pure CSS, SVG & Figma UI Icons, 6000+ glyphs, patterns, colors and layouts.
 - [Dynalon/mdwiki](https://github.com/Dynalon/mdwiki) - CMS/Wiki system using Javascript for 100% client side single page application using Markdown.
-- [byoungd/up](https://github.com/byoungd/up) - 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI
+- [byoungd/up](https://github.com/byoungd/up) - 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。
 - [pyllyukko/user.js](https://github.com/pyllyukko/user.js) - user.js -- Firefox configuration hardening
 - [chromatone/pitch-table-old](https://github.com/chromatone/pitch-table-old) - Colorful music note pitches and rhythm tempos in one table to explore
 - [chriszarate/bookmarkleter](https://github.com/chriszarate/bookmarkleter) - You have JavaScript. You need a bookmarklet. This does that.
@@ -854,7 +849,7 @@
 - [vonode/vonode-releases](https://github.com/vonode/vonode-releases) - Vonode 节点软件：安装包下载、安装指南与 Wiki（仅发布文件，不含源码）｜Vonode node software: releases, install guides and wiki. Release files only, no source code.
 - [EvanTop/EvanPhoto](https://github.com/EvanTop/EvanPhoto) - EvanPhoto 极简沉浸式画廊主题
 - [techinfo-apps/UnitCtrl](https://github.com/techinfo-apps/UnitCtrl) - See and control the Android devices at home from your Mac, or from each other. No ads, ever.
-- [ffinly/emby-companion](https://github.com/ffinly/emby-companion) - 🎬 Free, native SwiftUI app for discovering movies and TV on macOS. Browse curated lists and studio catalogs, search TMDB, and optionally check your Emby library. Supports external playback with progre
+- [ffinly/emby-companion](https://github.com/ffinly/emby-companion) - 🎬 Free, native SwiftUI app for Mac to discover movies and TV shows. Browse curated lists, explore studios, search TMDB, and check your Emby library. Supports external playback with progress sync, Movi
 - [jmooring/hugo-testing](https://github.com/jmooring/hugo-testing) - Hugo test sites related to Forum topics or GitHub issues
 - [ThomasKing2014/Pixel7_32bit_helper](https://github.com/ThomasKing2014/Pixel7_32bit_helper) - 
 - [shannpersand/comic-shanns](https://github.com/shannpersand/comic-shanns) - a classy font
@@ -1280,6 +1275,7 @@
 
 ## Rust 
 
+- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.
 - [aeroxy/paper-bro](https://github.com/aeroxy/paper-bro) - Paste an arXiv paper and get an interactive course.
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [ice-a/inkdown](https://github.com/ice-a/inkdown) - 
@@ -1302,9 +1298,10 @@
 - [wilsonglasser/oryxis](https://github.com/wilsonglasser/oryxis) - Rust SSH Client & Terminal Emulator with an encrypted vault, SFTP, port forwarding, cloud discovery, and P2P sync. Windows, macOS, Linux.
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff) - Fast, robust, accurate diffing
 - [emmertex/chromaforge](https://github.com/emmertex/chromaforge) - Raw Photo Management, with the dream to replace Lghtroom Classic, C1, and more.
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [Miaoyww/NonsPlayer](https://github.com/Miaoyww/NonsPlayer) - Multiple music streaming services & High performance. 跨平台、多音源的音乐播放器
 - [murongg/Tervia](https://github.com/murongg/Tervia) - A native terminal workspace for AI coding, with integrated Git, lightweight editing, and multi-project management.
-- [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Where one person's software lives.
+- [EpicenterHQ/epicenter](https://github.com/EpicenterHQ/epicenter) - Build and run personal apps in TypeScript on your own computer.
 - [tiffany352/rink-rs](https://github.com/tiffany352/rink-rs) - Unit conversion tool and library written in rust. Repo moving to Codeberg: https://codeberg.org/tiffany/rink
 - [jasonwhite/rudolfs](https://github.com/jasonwhite/rudolfs) - A high-performance, caching Git LFS server with an AWS S3 and local storage back-end.
 - [xi-editor/xi-editor](https://github.com/xi-editor/xi-editor) - A modern editor with a backend written in Rust.
@@ -1413,6 +1410,7 @@
 
 ## Swift 
 
+- [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) - Open-source, local-first AI podcast client & knowledge base (macOS, Docker, iOS TestFlight) — 75× Apple Silicon MLX transcription, bilingual notes, Ask Your Library RAG & 11 PKM exports.
 - [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
 - [depthsky2016/filewise](https://github.com/depthsky2016/filewise) - Rename files by what is inside them. A free, open-source Hazel alternative for Mac that needs no rules and runs on-device · 按内容自动起名的开源 Mac 文件整理
 - [daqing/danbo-swift-markdown](https://github.com/daqing/danbo-swift-markdown) - A markdown parsing and rendering library for Swift projects
@@ -1544,7 +1542,7 @@
 - [fanchenggang/Davflare](https://github.com/fanchenggang/Davflare) - Self-hosted cloud drive on Cloudflare R2 — web file manager + WebDAV, with chunked uploads, expiring share links, trash, thumbnails, search & API keys. | 基于 Cloudflare R2 的免费私有云盘：Web 文件管理 + WebDAV 服务，
 - [PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft) - PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading t
 - [bewcloud/bewcloud](https://github.com/bewcloud/bewcloud) - A simpler alternative to Nextcloud and ownCloud, built with TypeScript and Deno. 🦕
-- [besscroft/PicImpact](https://github.com/besscroft/PicImpact) - 自部署的摄影作品网站，支持多种功能特性。PicImpact，分享你和世界！
+- [VoidLumi/PicImpact](https://github.com/VoidLumi/PicImpact) - 自部署的摄影作品网站，支持多种功能特性。PicImpact，分享你和世界！
 - [PKM-er/obsidian-floating-toc-plugin](https://github.com/PKM-er/obsidian-floating-toc-plugin) - 
 - [KosmosisDire/obsidian-webpage-export](https://github.com/KosmosisDire/obsidian-webpage-export) - Export html from single files, canvas pages, or whole vaults. Direct access to the exported HTML files allows you to publish your digital garden anywhere. Focuses on flexibility, features, and style p
 - [G4brym/R2-Explorer](https://github.com/G4brym/R2-Explorer) - A Google Drive Interface for your Cloudflare R2 Buckets!
