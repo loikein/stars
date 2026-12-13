@@ -1642,6 +1642,7 @@
 
 ## linux 
 
+- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
 - [crossswift/crossswift](https://github.com/crossswift/crossswift) - SwiftUI-shaped declarative API over nativeapi's native Windows/Linux views. Unofficial; not affiliated with Apple.
@@ -1744,6 +1745,7 @@
 
 ## macos 
 
+- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.
 - [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
@@ -1774,7 +1776,7 @@
 - [techinfo-apps/Broomy](https://github.com/techinfo-apps/Broomy) - Broomy: a small, honest cleaner for your Mac. Free forever. No ads, ever. (Downloads only)
 - [DejavuMoe/Pail](https://github.com/DejavuMoe/Pail) - Cross-platform desktop manager for S3-compatible object storage: Amazon S3, MinIO, Cloudflare R2, VersityGW, Wasabi and other services that speak the S3 API.
 - [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk) - Mac.apk: Run Android apps natively on Apple Silicon Macs
-- [ffinly/emby-companion](https://github.com/ffinly/emby-companion) - 🎬 Free, native SwiftUI app for discovering movies and TV on macOS. Browse curated lists and studio catalogs, search TMDB, and optionally check your Emby library. Supports external playback with progre
+- [ffinly/emby-companion](https://github.com/ffinly/emby-companion) - 🎬 Free, native SwiftUI app for Mac to discover movies and TV shows. Browse curated lists, explore studios, search TMDB, and check your Emby library. Supports external playback with progress sync, Movi
 - [leemysw/yovoice](https://github.com/leemysw/yovoice) - Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
 - [Starmel/OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) - macOS dictation app
 - [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) - Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.
@@ -2154,7 +2156,6 @@
 
 ## others 
 
-- [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.
 - [aeroxy/paper-bro](https://github.com/aeroxy/paper-bro) - Paste an arXiv paper and get an interactive course.
 - [rfjakob/cshatag](https://github.com/rfjakob/cshatag) - Detect silent data corruption under Linux using sha256 stored in extended attributes
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
@@ -2624,7 +2625,7 @@
 - [apprenticeharper/DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) - DeDRM tools for ebooks
 - [pattle/simpsons-in-css](https://github.com/pattle/simpsons-in-css) - Simpsons characters in CSS
 - [klembot/twinejs](https://github.com/klembot/twinejs) - Twine, a tool for telling interactive, nonlinear stories
-- [byoungd/up](https://github.com/byoungd/up) - 人生指南 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI
+- [byoungd/up](https://github.com/byoungd/up) - 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。
 - [zgq354/weibo-rss](https://github.com/zgq354/weibo-rss) - 🍰 把喜欢的微博转为 RSS 订阅源
 - [corellium/projectsandcastle](https://github.com/corellium/projectsandcastle) - Supporting tools for Android/Linux on the iPhone
 - [Luterngun/Record_of_Survival_in_Digital_Totalitarian_Era](https://github.com/Luterngun/Record_of_Survival_in_Digital_Totalitarian_Era) - 数字极权时代生存手记 https://git.io/JtbpR
