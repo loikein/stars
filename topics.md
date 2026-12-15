@@ -236,7 +236,6 @@
 - [software](#software)
 - [sql-server](#sql-server)
 - [sqlite](#sqlite)
-- [static-site-generator](#static-site-generator)
 - [statistics](#statistics)
 - [sublime-text](#sublime-text)
 - [swift](#swift)
@@ -2161,7 +2160,7 @@
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
 - [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11
 - [ice-a/inkdown](https://github.com/ice-a/inkdown) - 
 - [HD838A/claude-code-config](https://github.com/HD838A/claude-code-config) - Claude Code statusline & dopamine theme config — 常驻显示最近一条消息、可读的 git 状态徽章、light/dark 自动切换
 - [raine/draftmux](https://github.com/raine/draftmux) - Draft GitHub, Slack, rich-text and plain-text messages with an agent, next to a live preview
@@ -2300,7 +2299,7 @@
 - [karlicoss/promnesia](https://github.com/karlicoss/promnesia) - Another piece of your extended mind
 - [mgdm/htmlq](https://github.com/mgdm/htmlq) - Like jq, but for HTML.
 - [jpochyla/psst](https://github.com/jpochyla/psst) - Fast and multi-platform Spotify client with native GUI
-- [SlidePilot/SlidePilot-macOS](https://github.com/SlidePilot/SlidePilot-macOS) - Ultimate PDF Presentation Tool for macOS 🖥
+- [SlidePilot/SlidePilot-macOS](https://github.com/SlidePilot/SlidePilot-macOS) - Archived. SlidePilot continues in SlidePilot/SlidePilot-Universal.
 - [mosynthkey/Melissa](https://github.com/mosynthkey/Melissa) - A music player for musical instrument practice
 - [chinatimeline/data](https://github.com/chinatimeline/data) - 中国政治和社会事件时间线数据仓库 Database for the timeline of political and societal events in China
 - [bashtage/linearmodels](https://github.com/bashtage/linearmodels) - Additional linear models including instrumental variable and panel data models that are missing from statsmodels.
@@ -2313,6 +2312,7 @@
 - [MaddTheSane/ManOpen](https://github.com/MaddTheSane/ManOpen) - ManOpen is a Universal Mac OS X application for viewing Unix manual pages.
 - [zzanehip/The-OldOS-Project](https://github.com/zzanehip/The-OldOS-Project) - Recreating a fully functional version of iOS 4 in SwiftUI.
 - [stirtingale/Alfred---Toggle-Function-Keys-On-Of](https://github.com/stirtingale/Alfred---Toggle-Function-Keys-On-Of) - Toggles Function Keys in OSX Catalina using Apple Script
+- [bjango/Hugs](https://github.com/bjango/Hugs) - 🤗 A super simple starting point for Hugo websites.
 - [max-mapper/menubar](https://github.com/max-mapper/menubar) - ➖ high level way to create menubar desktop applications with electron
 - [pawelgrzybek/div](https://github.com/pawelgrzybek/div) - Div — a simple Alfred window manager
 - [jnewland/alfred-open-windows](https://github.com/jnewland/alfred-open-windows) - Alfred extension to switch between open windows of the currently focused application
@@ -2563,6 +2563,7 @@
 - [bake/solar-theme-hugo](https://github.com/bake/solar-theme-hugo) - A port of solar-theme-ghost for Hugo
 - [dashdashzako/hugo-journal](https://github.com/dashdashzako/hugo-journal) - Minimalist theme for gohugo
 - [jimram/nav-target](https://github.com/jimram/nav-target) - Simple, Semantic, Script-free, Accessible Navigation Pattern.
+- [salcan/BeyondNothing](https://github.com/salcan/BeyondNothing) - Hugo Theme
 - [sfengyuan/edidor](https://github.com/sfengyuan/edidor) - A hugo theme that looks like an editor with a builtin style generator, INFINITE COLOR MODE from a market perspective. 😂
 - [vividvilla/ezhil](https://github.com/vividvilla/ezhil) - Clean and minimal personal blog theme for Hugo
 - [ericwbailey/empathy-prompts](https://github.com/ericwbailey/empathy-prompts) - 💡 Ideas to help consider Inclusive Design principles when making things for others to use.
@@ -2789,6 +2790,7 @@
 - [wshuyi/mindmap2slide](https://github.com/wshuyi/mindmap2slide) - convert Mindnode Mindmap (textbundle format) to reveal.js slides
 - [semver/semver](https://github.com/semver/semver) - Semantic Versioning Specification
 - [yihui/r-ninja](https://github.com/yihui/r-ninja) - R语言忍者秘笈
+- [surajmandalcell/potato-dark](https://github.com/surajmandalcell/potato-dark) - Dark and elegant blog theme for goHugo static site generator.
 - [ku/CreateLink](https://github.com/ku/CreateLink) - Make Link alternative to chrome
 - [rstudio/webinars](https://github.com/rstudio/webinars) - Code and slides for RStudio webinars
 - [xianmin/hugo-theme-jane](https://github.com/xianmin/hugo-theme-jane) - A readable & concise theme for Hugo, color schemes to choose, easy to personalize. Working well since 2018.
@@ -3341,18 +3343,6 @@
 - [casnode/casnode](https://github.com/casnode/casnode) - Open-source forum with the look and features of Discourse, built with Go, Next.js and Casdoor SSO. Works with MySQL, PostgreSQL, SQLite and SQL Server
 - [nocodb/nocodb](https://github.com/nocodb/nocodb) - 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
 - [DO-SAY-GO/tdf](https://github.com/DO-SAY-GO/tdf) - TDF: capture web pages as portable archives for research and evidence
-
-## static-site-generator 
-
-- [bjango/Hugs](https://github.com/bjango/Hugs) - 🤗 A super simple starting point for Hugo websites.
-- [nirname/documentary](https://github.com/nirname/documentary) - Static website compiler with markdown, charts and graphs support
-- [nsbgn/pandoc.mk](https://github.com/nsbgn/pandoc.mk) - Simple PDF & static website generation using `make`, `jq` and `pandoc`.
-- [Vagr9K/gatsby-advanced-starter](https://github.com/Vagr9K/gatsby-advanced-starter) - A high performance skeleton starter for GatsbyJS with an advanced feature set.
-- [stackbit/jamstackthemes](https://github.com/stackbit/jamstackthemes) - A list of themes and starters for JAMstack sites.
-- [salcan/BeyondNothing](https://github.com/salcan/BeyondNothing) - Hugo Theme
-- [kakawait/hugo-tranquilpeak-theme](https://github.com/kakawait/hugo-tranquilpeak-theme) - A gorgeous responsive theme for Hugo blog framework
-- [tighten/jigsaw](https://github.com/tighten/jigsaw) - Simple static sites with Laravel’s Blade.
-- [surajmandalcell/potato-dark](https://github.com/surajmandalcell/potato-dark) - Dark and elegant blog theme for goHugo static site generator.
 
 ## statistics 
 
