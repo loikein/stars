@@ -2155,6 +2155,7 @@
 
 ## others 
 
+- [w3c/type-samples](https://github.com/w3c/type-samples) - A place to find and contribute examples of typographic features in text, especially from non-Latin scripts.  Please read the instructions below before contributing images or comments. Use this link to
 - [aeroxy/paper-bro](https://github.com/aeroxy/paper-bro) - Paste an arXiv paper and get an interactive course.
 - [rfjakob/cshatag](https://github.com/rfjakob/cshatag) - Detect silent data corruption under Linux using sha256 stored in extended attributes
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
