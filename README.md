@@ -105,6 +105,7 @@
 
 - [G-Stas/Volumey](https://github.com/G-Stas/Volumey) - A volume mixer for Windows with global hotkeys for every app and device.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX) - ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types t
+- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [atonasting/marysue-encoder](https://github.com/atonasting/marysue-encoder) - 把任意文字和玛丽苏体的姓名进行加密转换
 - [microsoft/VisualStudioUninstaller](https://github.com/microsoft/VisualStudioUninstaller) - Visual Studio Uninstallation sometimes can be unreliable and often leave out a lot of unwanted artifacts. Visual Studio Uninstaller is designed to thoroughly and reliably remove these unwanted artifac
 
@@ -112,7 +113,7 @@
 
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
-- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (Swift/C++17, 1.7 MB)｜开源免费纯原生敲键盘猫咪桌宠（macOS·Win·Linux·统信UOS / 2.5D转头 / OBS透明绿幕 / 在线皮肤工坊与插件市场）
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
 - [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11
 - [nachr-x/nnstream](https://github.com/nachr-x/nnstream) - Low-latency Windows → macOS LAN game & desktop streaming — 5K/4K 144Hz, 10-bit HDR, AMD/Intel/NVIDIA hardware encoding.
 - [gabitoesmiapodo/foo_openlyrics_MacOS](https://github.com/gabitoesmiapodo/foo_openlyrics_MacOS) - foo_openlyrics Mac port
@@ -256,7 +257,7 @@
 - [rfjakob/cshatag](https://github.com/rfjakob/cshatag) - Detect silent data corruption under Linux using sha256 stored in extended attributes
 - [2fa0/snapover](https://github.com/2fa0/snapover) - One clipboard across Mac and Windows — text, images, files and folders over an encrypted direct link. No account, no cloud.
 - [My-Search/ZJPanel](https://github.com/My-Search/ZJPanel) - ZJ Nginx Linux运维面板
-- [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) - One self-hosted app for your shows, movies and music.
+- [HolyArrs/HolyArrs](https://github.com/HolyArrs/HolyArrs) - One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.
 - [foursmith/vl](https://github.com/foursmith/vl) - Read code, review Git diffs, and make quick edits right in your terminal, just like in VS Code.
 - [XTLS/RealiTLScanner](https://github.com/XTLS/RealiTLScanner) - A TLS server scanner for Reality
 - [Kaiyuan/hugo-panel](https://github.com/Kaiyuan/hugo-panel) - hugo panel
@@ -292,7 +293,6 @@
 
 ## HTML 
 
-- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [tjsky/pinyin-annotator](https://github.com/tjsky/pinyin-annotator) - 一键给中文文章加上汉语拼音，生成适合幼儿园至小学低年级儿童的注音读物。
 - [caikaidev/hackertube-cn](https://github.com/caikaidev/hackertube-cn) - 从 V2EX 高互动讨论里挖出的视频与博主清单——网友原话背书、纯外链的静态索引站
 - [vladocar/Sumi.css](https://github.com/vladocar/Sumi.css) - A minimalist, classless-first CSS framework.
@@ -436,6 +436,7 @@
 - [w3c/type-samples](https://github.com/w3c/type-samples) - A place to find and contribute examples of typographic features in text, especially from non-Latin scripts.  Please read the instructions below before contributing images or comments. Use this link to
 - [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
+- [trycarlos/carlos](https://github.com/trycarlos/carlos) - A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.
 - [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - 🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.
 - [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) - 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘
@@ -970,6 +971,7 @@
 - [anrt-type/ANRT-Baskervville](https://github.com/anrt-type/ANRT-Baskervville) - Revival of Jacob's revival of Baskerville's typeface designed by ANRT students in 2017-2018.
 - [zhongyi-tong/git-recipes](https://github.com/zhongyi-tong/git-recipes) - 🥡 Git recipes in Chinese by Zhongyi Tong. 高质量的Git中文教程.
 - [aifou-kfmark/KFMARK](https://github.com/aifou-kfmark/KFMARK) - A free app for benchmarking Android 3D games.
+- [datacamp/datacamp-light](https://github.com/datacamp/datacamp-light) - Convert any blog or website to an interactive learning platform for data science
 - [lingtalfi/newFileWithPrompt](https://github.com/lingtalfi/newFileWithPrompt) - On mac, create a new file in one click and prompting you for the filename
 - [fwolf/awesome-telegram-bot](https://github.com/fwolf/awesome-telegram-bot) - Manual picked bot of Telegram.
 - [yisibl/emmet-plus](https://github.com/yisibl/emmet-plus) - Emmet plus 让 Emmet 更强大
@@ -1079,7 +1081,6 @@
 - [nicrivard/readwise2directory](https://github.com/nicrivard/readwise2directory) - Fetch new highlights from Readwise and create or update markdown files in directory (e.g. Dropbox)
 - [cockpit-project/cockpit](https://github.com/cockpit-project/cockpit) - Cockpit is a web-based graphical interface for servers.
 - [StevenBlack/hosts](https://github.com/StevenBlack/hosts) - 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.
-- [nhtua/greencam](https://github.com/nhtua/greencam) - a virtual green backdrop for OBS Studio
 - [JaidedAI/EasyOCR](https://github.com/JaidedAI/EasyOCR) - Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc.
 - [TabbycatDebate/tabbycat](https://github.com/TabbycatDebate/tabbycat) - Debating tournament tabulation software for British Parliamentary and a variety of two-team parliamentary formats
 - [lukewaite/alfred-gitlab](https://github.com/lukewaite/alfred-gitlab) - A GitLab workflow for Alfred 3
@@ -1310,6 +1311,7 @@
 - [jpochyla/psst](https://github.com/jpochyla/psst) - Fast and multi-platform Spotify client with native GUI
 - [asciinema/asciinema](https://github.com/asciinema/asciinema) - Terminal session recorder, streamer and player 📹
 - [starship/starship](https://github.com/starship/starship) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!
+- [nhtua/greencam](https://github.com/nhtua/greencam) - a virtual green backdrop for OBS Studio
 - [GRVYDEV/Project-Lightspeed](https://github.com/GRVYDEV/Project-Lightspeed) - A self contained OBS -&gt; FTL -&gt; WebRTC live streaming server. Comprised of 3 parts once configured anyone can achieve sub-second OBS to the browser livestreaming
 - [rome/tools](https://github.com/rome/tools) - Unified developer tools for JavaScript, TypeScript, and the web
 - [nikivdev/code](https://github.com/nikivdev/code) - 
@@ -1469,7 +1471,6 @@
 - [fphilipe/PageExtender.app](https://github.com/fphilipe/PageExtender.app) - Safari extension that injects custom CSS and JS files based on page host.
 - [cormiertyshawn895/Retroactive](https://github.com/cormiertyshawn895/Retroactive) - Run Aperture, iPhoto, and iTunes on macOS Golden Gate, macOS Tahoe, macOS Sequoia, macOS Sonoma, macOS Ventura, macOS Monterey, macOS Big Sur, and macOS Catalina. Xcode 11.7 on macOS Mojave. Final Cut
 - [Kyome22/GitGrass](https://github.com/Kyome22/GitGrass) - GitHub Contributions Checker on the mac menubar.
-- [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [thompsonate/Shifty](https://github.com/thompsonate/Shifty) - ☀️ A macOS menu bar app that gives you more control over Night Shift.
 - [mohamed-arradi/AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac) - Your AirPods Battery levels at your status bar | MacOS | Widget
 - [taggon/highlight](https://github.com/taggon/highlight) - Rich featured syntax highlighter for Keynote slides.
@@ -1665,7 +1666,6 @@
 - [majodev/google-webfonts-helper](https://github.com/majodev/google-webfonts-helper) - A Hassle-Free Way to Self-Host Google Fonts. Get eot, ttf, svg, woff and woff2 files + CSS snippets
 - [ku/CreateLink](https://github.com/ku/CreateLink) - Make Link alternative to chrome
 - [jupyterlab/jupyterlab-toc](https://github.com/jupyterlab/jupyterlab-toc) - Table of Contents extension for JupyterLab
-- [datacamp/datacamp-light](https://github.com/datacamp/datacamp-light) - Convert any blog or website to an interactive learning platform for data science
 - [felixrieseberg/windows95](https://github.com/felixrieseberg/windows95) - Windows 95 in an app. Runs on macOS, Linux, and Windows.
 - [microsoft/vscode-cpptools](https://github.com/microsoft/vscode-cpptools) - Official repository for the Microsoft C/C++ extension for VS Code.
 
