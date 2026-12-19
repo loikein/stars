@@ -743,7 +743,6 @@
 
 ## csharp 
 
-- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek
 - [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX) - ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types t
 
@@ -1877,6 +1876,7 @@
 - [dofy/learning-vim](https://github.com/dofy/learning-vim) - Interactive, offline-ready Vim course with side-by-side lessons and hands-on practice.
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [daqing/danbo-swift-markdown](https://github.com/daqing/danbo-swift-markdown) - A markdown parsing and rendering library for Swift projects
+- [jstzwj/Muffin](https://github.com/jstzwj/Muffin) - Yet Another Fast and Lightweight Markdown Editor.
 - [tenglvjun/mktero](https://github.com/tenglvjun/mktero) - Turn Zotero PDFs into source-linked Markdown. The default conversion uses your Mktero account.
 - [yamlresume/yamlresume](https://github.com/yamlresume/yamlresume) - Resumes as code in YAML, brought to you with ❤️ by PPResume.
 - [sparanoid/chinese-copywriting-guidelines](https://github.com/sparanoid/chinese-copywriting-guidelines) - Chinese copywriting guidelines for better written communication／中文文案排版指北
@@ -1949,6 +1949,8 @@
 
 ## mcp 
 
+- [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) - Open-source, local-first AI podcast client & knowledge studio (macOS, Windows, Linux, Docker, iOS) — 75× Apple Silicon MLX transcription, bilingual notes, Ask Library RAG & 11 PKM exports.
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
 - [depthsky2016/shotbox](https://github.com/depthsky2016/shotbox) - Screenshots you can find again by any word in them. A free, open-source Mac menu bar app with on-device OCR · Mac 菜单栏截图工具：截图后在本机识别文字，记得一个词就能搜回原图
 - [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
@@ -1964,6 +1966,7 @@
 
 ## mcp-server 
 
+- [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) - Open-source, local-first AI podcast client & knowledge studio (macOS, Windows, Linux, Docker, iOS) — 75× Apple Silicon MLX transcription, bilingual notes, Ask Library RAG & 11 PKM exports.
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
 - [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
 - [Acorn2/devnook](https://github.com/Acorn2/devnook) - Local project and dev service manager for macOS. Discover projects, open editors, run services, and inspect ports and logs. Built with Tauri and Rust, with CLI and MCP support.
@@ -2202,7 +2205,6 @@
 - [jamesondh/chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth) - the ultimate vocal synthesizer - sing, speak, beatbox, and more
 - [HaujetZhao/CapsWriter-Offline](https://github.com/HaujetZhao/CapsWriter-Offline) - PC 端语音输入工具，离线识别，高准确率、低延迟，支持热词、LLM润色。按住CapsLock或鼠标侧键X2说话，松开自动上屏。
 - [8rank/iKnow](https://github.com/8rank/iKnow) - Viz. Apple IntelligencePlatform store
-- [jstzwj/Muffin](https://github.com/jstzwj/Muffin) - Yet Another Fast and Lightweight Markdown Editor.
 - [est/Distill-SVG](https://github.com/est/Distill-SVG) - 把截图蒸馏成矢量图 Screenshots to copy-pastable SVG
 - [BHznJNs/termux-containers](https://github.com/BHznJNs/termux-containers) - 
 - [xiaoyou5602/Unfixed](https://github.com/xiaoyou5602/Unfixed) - 以 aro/ace 社群概念为起点，关于吸引体验、情感认知与亲密关系的互动式自我探索测试
@@ -3207,6 +3209,7 @@
 
 ## rust 
 
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。
 - [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [hyscaler/HyScribe](https://github.com/hyscaler/HyScribe) - HyScribe: Drop-in WordPress Rust replacement
@@ -3715,7 +3718,7 @@
 
 ## windows 
 
-- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek
+- [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) - One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
 - [2fa0/snapover](https://github.com/2fa0/snapover) - One clipboard across Mac and Windows — text, images, files and folders over an encrypted direct link. No account, no cloud.
 - [nachr-x/nnstream](https://github.com/nachr-x/nnstream) - Low-latency Windows → macOS LAN game & desktop streaming — 5K/4K 144Hz, 10-bit HDR, AMD/Intel/NVIDIA hardware encoding.
