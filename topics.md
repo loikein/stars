@@ -569,7 +569,7 @@
 - [utags/utags](https://github.com/utags/utags) - 🏷️ Allow users to add custom tags to links.
 - [haohailong/LinkTap](https://github.com/haohailong/LinkTap) - LinkTap - Copy any link URL with a customizable modifier-key click. Fast, private, and multilingual.
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
-- [setube/github-chinese](https://github.com/setube/github-chinese) - 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色（Chrome、Edge、Firefox、Safari）
+- [setube/github-chinese](https://github.com/setube/github-chinese) - 把 GitHub 界面翻译成简体中文、繁体中文的浏览器扩展，支持企业版站点；附带下载加速、搜索净化、自动加载、图片预览、下载次数、新标签页打开、下载文件夹、中文自述文件、更新时间着色、中英对照、存储库分组（Chrome、Edge、Firefox、Safari）
 - [loethen/captioncat](https://github.com/loethen/captioncat) - A pixel cat that lives on your YouTube captions and keeps you company through the long listens. Chrome extension with a paper caption skin, hover translation and word saving.
 - [hoothin/UserScripts](https://github.com/hoothin/UserScripts) - Greasemonkey scripts ( Pagetual / Picviewer CE+ / DownloadAllContent ) 油猴腳本集 ユーザースクリプト集
 - [samuelmaddock/electron-browser-shell](https://github.com/samuelmaddock/electron-browser-shell) - A minimal, tabbed web browser with support for Chrome extensions—built on Electron.
@@ -2237,7 +2237,7 @@
 - [geotrev/airleventy](https://github.com/geotrev/airleventy) - 11ty with minimal tooling extensions. Write with Sass & modern JS.
 - [Effective-Immediately/effective-immediately](https://github.com/Effective-Immediately/effective-immediately) - Layoffs are hard. Help each other— Effective Immediately. Everything an employer, colleague, or job seeker can use for support after layoffs.
 - [yemount/pose-animator](https://github.com/yemount/pose-animator) - 
-- [tiffany352/rink-rs](https://github.com/tiffany352/rink-rs) - Unit conversion tool and library written in rust. Repo moving to Codeberg: https://codeberg.org/tiffany/rink
+- [tiffany352/rink-rs](https://github.com/tiffany352/rink-rs) - Unit conversion tool and library written in rust. Repo has moved to Codeberg: https://codeberg.org/tiffany/rink
 - [gedoor/legado](https://github.com/gedoor/legado) - Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。
 - [alexanderjamesrohrig/TableTool](https://github.com/alexanderjamesrohrig/TableTool) - CSV editor for macOS
 - [sevi418/meow-one-page-resume](https://github.com/sevi418/meow-one-page-resume) - A cat-powered one-page resume template 🐱
