@@ -114,7 +114,7 @@
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://g
 - [nachr-x/nnstream](https://github.com/nachr-x/nnstream) - Low-latency Windows → macOS LAN game & desktop streaming — 5K/4K 144Hz, 10-bit HDR, AMD/Intel/NVIDIA hardware encoding.
 - [gabitoesmiapodo/foo_openlyrics_MacOS](https://github.com/gabitoesmiapodo/foo_openlyrics_MacOS) - foo_openlyrics Mac port
 - [Nodesclock/Blinker-Fluid](https://github.com/Nodesclock/Blinker-Fluid) - Chromium Blink + V8 browser engine ported to iOS 15.4 with no WebKit.
@@ -232,7 +232,7 @@
 
 ## Dart 
 
-- [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器
+- [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 跨平台的哔哩哔哩音乐播放器
 - [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [Predidit/Kazumi](https://github.com/Predidit/Kazumi) - 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
 - [0x696c757a696f/lumtub](https://github.com/0x696c757a696f/lumtub) - Cross-platform YouTube client with mpv playback, local recommendations, bilingual subtitles and live danmaku.
