@@ -111,7 +111,7 @@
 
 ## C++ 
 
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
 - [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://g
@@ -620,6 +620,7 @@
 - [JayXon/MoreMovieRatings](https://github.com/JayXon/MoreMovieRatings) - Show IMDb ratings on Douban, and vice versa
 - [stefansundin/duplicate-tab](https://github.com/stefansundin/duplicate-tab) - Press Alt+Shift+D to duplicate the current tab (Option+Shift+D on Mac).
 - [jdhartley/terminal-for-fitbit](https://github.com/jdhartley/terminal-for-fitbit) - Terminal is a Fitbit clock face styled to match a terminal session in a Unix environment
+- [sb2nov/mac-setup](https://github.com/sb2nov/mac-setup) - Installing Development environment on macOS
 - [CamHenlin/iMessageWebClient](https://github.com/CamHenlin/iMessageWebClient) - send and receive iMessages on anything with a web browser
 - [menzi11/BullshitGenerator](https://github.com/menzi11/BullshitGenerator) - Needs to generate some texts to test if my GUI rendering codes good or not. so I made this.
 - [Xmader/bilitwin](https://github.com/Xmader/bilitwin) - bilibili merged flv+mp4+ass+enhance / 哔哩哔哩: 超清FLV下载, FLV合并, 原生MP4下载, 弹幕ASS下载, CC字幕转码ASS下载, AAC音频下载, MKV打包, 播放体验增强, 原生appsecret, 不借助其他网站
@@ -1646,7 +1647,6 @@
 - [wenyan-lang/wenyan](https://github.com/wenyan-lang/wenyan) - 文言文編程語言 A programming language for the ancient Chinese.
 - [ShunCai/QZoneExport](https://github.com/ShunCai/QZoneExport) - QQ空间导出助手，用于备份QQ空间的说说、日志、私密日记、相册、视频、留言板、QQ好友、收藏夹、分享、最近访客为文件，便于迁移与保存
 - [wulkano/Kap](https://github.com/wulkano/Kap) - An open-source screen recorder built with web technology
-- [sb2nov/mac-setup](https://github.com/sb2nov/mac-setup) - Installing Development environment on macOS
 - [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB) - 🇨🇳 Chinese sticker pack,More joy / 表情包的博物馆, Github最有毒的仓库, 中国表情包大集合, 聚欢乐~
 - [metowolf/vCards](https://github.com/metowolf/vCards) - 📡️ vCards 中国黄页 - 优化 iOS/Android 来电、信息界面体验
 - [soruly/trace.moe-telegram-bot](https://github.com/soruly/trace.moe-telegram-bot) - This Telegram Bot can tell the anime when you send an screenshot to it
