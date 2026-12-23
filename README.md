@@ -91,6 +91,7 @@
 - [ventoy/Ventoy](https://github.com/ventoy/Ventoy) - A new bootable USB solution.
 - [asmvik/yabai](https://github.com/asmvik/yabai) - A tiling window manager for macOS based on binary space partitioning
 - [hantuzun/hr-code](https://github.com/hantuzun/hr-code) - Human Response Code: Designed to be recognized by humans and OCR. Encodes all valid URL characters to images.
+- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 - [corellium/projectsandcastle](https://github.com/corellium/projectsandcastle) - Supporting tools for Android/Linux on the iPhone
 - [sdlpal/sdlpal](https://github.com/sdlpal/sdlpal) - SDL-based reimplementation of the classic Chinese-language RPG known as PAL.
 - [jjgod/mac-dictionary-kit](https://github.com/jjgod/mac-dictionary-kit) - Dictionary conversion tool for Mac OS X 10.5 and above
@@ -113,7 +114,7 @@
 
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [Henglie/Evihcra](https://github.com/Henglie/Evihcra) - 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。
-- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (1.5 MB, macOS/Win/Linux)｜KuroCat 官网 kurocat.cc：纯原生敲键盘猫咪桌宠与皮肤工坊
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (v1.10.0, 448 KB–2.1 MB, macOS/Win/Linux/UOS)｜官网 kurocat.cc：纯原生桌面打字猫、143+ 皮肤与 11 插件
 - [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://g
 - [nachr-x/nnstream](https://github.com/nachr-x/nnstream) - Low-latency Windows → macOS LAN game & desktop streaming — 5K/4K 144Hz, 10-bit HDR, AMD/Intel/NVIDIA hardware encoding.
 - [gabitoesmiapodo/foo_openlyrics_MacOS](https://github.com/gabitoesmiapodo/foo_openlyrics_MacOS) - foo_openlyrics Mac port
@@ -233,7 +234,6 @@
 ## Dart 
 
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 跨平台的哔哩哔哩音乐播放器
-- [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [Predidit/Kazumi](https://github.com/Predidit/Kazumi) - 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
 - [0x696c757a696f/lumtub](https://github.com/0x696c757a696f/lumtub) - Cross-platform YouTube client with mpv playback, local recommendations, bilingual subtitles and live danmaku.
 
@@ -262,7 +262,7 @@
 - [XTLS/RealiTLScanner](https://github.com/XTLS/RealiTLScanner) - A TLS server scanner for Reality
 - [Kaiyuan/hugo-panel](https://github.com/Kaiyuan/hugo-panel) - hugo panel
 - [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.
-- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results at the cost of small models
+- [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results
 - [mintfog/sniffy](https://github.com/mintfog/sniffy) - 开源跨平台抓包调试工具，支持 HTTPS / WebSocket / gRPC / SSE，断点、Mock、JS 插件与 Headless API · Open-source cross-platform HTTP(S) debugging proxy
 - [funland/foliospace-Library](https://github.com/funland/foliospace-Library) - Your personal digital assent library runs on NAS or Dokcer
 - [omnara-ai/omnara](https://github.com/omnara-ai/omnara) - The open-source managed agent platform. A self-hostable alternative to Claude Managed Agents and OpenAI's Agents API.
@@ -433,6 +433,8 @@
 
 ## JavaScript 
 
+- [liuslevis/filmlab](https://github.com/liuslevis/filmlab) - 
+- [EveningStudy/books-plus](https://github.com/EveningStudy/books-plus) - 与 Apple Books 同步的 Windows / macOS 阅读器，支持云端书库、阅读进度、笔记、朗读与桌面字幕。A Windows/macOS reader that syncs with Apple Books, with cloud libraries, reading progress, notes, read-aloud and desktop subtitles.
 - [w3c/type-samples](https://github.com/w3c/type-samples) - A place to find and contribute examples of typographic features in text, especially from non-Latin scripts.  Please read the instructions below before contributing images or comments. Use this link to
 - [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
 - [happyokay/Mastodon-in-blog](https://github.com/happyokay/Mastodon-in-blog) - Simple and fast personal status website powered by Cloudflare services.
@@ -806,7 +808,6 @@
 - [lmparppei/Beat](https://github.com/lmparppei/Beat) - Beat - a simple and elegant screenwriting app for macOS
 - [asmagill/hammerspoon_asm.undocumented](https://github.com/asmagill/hammerspoon_asm.undocumented) - Hammerspoon and Mjolnir modules utilizing undocumented APIs
 - [subethaedit/SubEthaEdit](https://github.com/subethaedit/SubEthaEdit) - General purpose plain text editor for macOS. Widely known for its live collaboration feature.
-- [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 - [w0lfschild/moreMenu](https://github.com/w0lfschild/moreMenu) - 👉 It's my menu and I need it now!
 - [Kapeli/Dash-iOS](https://github.com/Kapeli/Dash-iOS) - Dash for iOS was discontinued. Please check out Dash for macOS instead.
 - [samuelclay/turntouch-mac](https://github.com/samuelclay/turntouch-mac) - Turn Touch Mac app
@@ -850,7 +851,7 @@
 - [vonode/vonode-releases](https://github.com/vonode/vonode-releases) - Vonode 节点软件：安装包下载、安装指南与 Wiki（仅发布文件，不含源码）｜Vonode node software: releases, install guides and wiki. Release files only, no source code.
 - [EvanTop/EvanPhoto](https://github.com/EvanTop/EvanPhoto) - EvanPhoto 极简沉浸式画廊主题
 - [techinfo-apps/UnitCtrl](https://github.com/techinfo-apps/UnitCtrl) - See and control the Android devices at home from your Mac, or from each other. No ads, ever.
-- [ffinly/emby-companion](https://github.com/ffinly/emby-companion) - 🎬 Free, native SwiftUI app for Mac to discover movies and TV shows. Browse curated lists, explore studios, search TMDB, and check your Emby library. Supports external playback with progress sync, Movi
+- [ffinly/emby-companion](https://github.com/ffinly/emby-companion) - 🎬 Free, native SwiftUI app for Mac to discover movies and TV shows. Browse curated lists, explore studios, search TMDB, and check your Emby library. Supports external playback with progress sync, Seer
 - [jmooring/hugo-testing](https://github.com/jmooring/hugo-testing) - Hugo test sites related to Forum topics or GitHub issues
 - [ThomasKing2014/Pixel7_32bit_helper](https://github.com/ThomasKing2014/Pixel7_32bit_helper) - 
 - [shannpersand/comic-shanns](https://github.com/shannpersand/comic-shanns) - a classy font
@@ -1022,6 +1023,7 @@
 
 ## Python 
 
+- [littleben/a7cr-creative-look-tools](https://github.com/littleben/a7cr-creative-look-tools) - A7CR 2.01 research: agent-neutral Python/JSON projects, single-slot CC and incremental portrait looks, English/Chinese docs. Source only; private per-body artifacts required.
 - [depthsky2016/shotbox](https://github.com/depthsky2016/shotbox) - Screenshots you can find again by any word in them. A free, open-source Mac menu bar app with on-device OCR · Mac 菜单栏截图工具：截图后在本机识别文字，记得一个词就能搜回原图
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
 - [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
@@ -1174,7 +1176,6 @@
 - [jantic/DeOldify](https://github.com/jantic/DeOldify) - A Deep Learning based project for colorizing and restoring old images (and video!)
 - [EthanDev001/YouTube-Report](https://github.com/EthanDev001/YouTube-Report) - :bar_chart: Generate a personal YouTube report from your Google Takeout data
 - [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Clone a voice in 5 seconds to generate arbitrary speech in real-time
-- [dabeaz/python-cookbook](https://github.com/dabeaz/python-cookbook) - Code samples from the "Python Cookbook, 3rd Edition", published by O'Reilly & Associates, May, 2013.
 - [fuzeman/trakt.py](https://github.com/fuzeman/trakt.py) - Python interface for the Trakt.tv API
 - [xbgmsharp/trakt](https://github.com/xbgmsharp/trakt) - Import CSV to Trakt.tv list and Export Trakt.tv list into CSV
 - [d3npa/universe](https://github.com/d3npa/universe) - A minimal unmanaged blog app written in Flask
@@ -1287,6 +1288,7 @@
 - [ca-x/starstack](https://github.com/ca-x/starstack) - 一个个人 GitHub Star 仓库的「收藏管理 + 语义检索」工具。
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
+- [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [Feihei/PReferZ](https://github.com/Feihei/PReferZ) - A cross-platform lightweight chalkboard for inspiration, easy to use and no dependency
 - [Acorn2/devnook](https://github.com/Acorn2/devnook) - Local project and dev service manager for macOS. Discover projects, open editors, run services, and inspect ports and logs. Built with Tauri and Rust, with CLI and MCP support.
 - [zuoxinyu/xrose](https://github.com/zuoxinyu/xrose) - Native, cross-platform proxy and mesh client build with GPUI
@@ -1411,6 +1413,9 @@
 
 ## Swift 
 
+- [apple/container](https://github.com/apple/container) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+- [hanguokai/sublime-swift](https://github.com/hanguokai/sublime-swift) - Modern, lightweight Swift 6 syntax highlighting and symbol navigation for Sublime Text 4.
+- [MMFoundation/OhMyShot](https://github.com/MMFoundation/OhMyShot) - A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 26+.
 - [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) - Open-source, local-first AI podcast client & knowledge studio (macOS, Windows, Linux, Docker, iOS) — 75× Apple Silicon MLX transcription, bilingual notes, Ask Library RAG & 11 PKM exports.
 - [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, in one app
 - [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
