@@ -1036,6 +1036,7 @@
 
 ## english 
 
+- [lingodew/phrase-sans](https://github.com/lingodew/phrase-sans) - An OpenType font that automatically highlights 8,800+ English phrases in 3 semantic colors as you type — zero JavaScript required.
 - [zguiyang/gloaming-reader](https://github.com/zguiyang/gloaming-reader) - AI-native English reading environment — upload your own EPUB, look up and translate in place, and keep reading with calm contextual AI.
 - [dongyuwei/hallelujahIM](https://github.com/dongyuwei/hallelujahIM) - hallelujahIM(哈利路亚 英文输入法) is  an intelligent English input method with auto-suggestions and spell check features.
 
@@ -1094,6 +1095,7 @@
 
 ## font 
 
+- [lingodew/phrase-sans](https://github.com/lingodew/phrase-sans) - An OpenType font that automatically highlights 8,800+ English phrases in 3 semantic colors as you type — zero JavaScript required.
 - [unicode-org/cjk-symbols](https://github.com/unicode-org/cjk-symbols) - CJK Symbols
 - [justfont/open-huninn-font](https://github.com/justfont/open-huninn-font) - “jf open-huninn” (jf open 粉圓) is an Open-Source Traditional Chinese Rounded Typeface specially designed for better use in Taiwan. The font includes commonly used characters in Taiwan, Bopomofo, and ev
 - [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) - An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。
@@ -2167,6 +2169,7 @@
 
 ## others 
 
+- [jingguanzhang/easyBook](https://github.com/jingguanzhang/easyBook) - 易籍
 - [liuslevis/filmlab](https://github.com/liuslevis/filmlab) - 
 - [apple/container](https://github.com/apple/container) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
 - [littleben/a7cr-creative-look-tools](https://github.com/littleben/a7cr-creative-look-tools) - A7CR 2.01 research: agent-neutral Python/JSON projects, single-slot CC and incremental portrait looks, English/Chinese docs. Source only; private per-body artifacts required.
