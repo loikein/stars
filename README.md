@@ -1316,7 +1316,7 @@
 - [jpochyla/psst](https://github.com/jpochyla/psst) - Fast and multi-platform Spotify client with native GUI
 - [asciinema/asciinema](https://github.com/asciinema/asciinema) - Terminal session recorder, streamer and player 📹
 - [starship/starship](https://github.com/starship/starship) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!
-- [nhtua/greencam](https://github.com/nhtua/greencam) - a virtual green backdrop for OBS Studio
+- [nhtua/greencam](https://github.com/nhtua/greencam) - A virtual webcam source with rich interactive features and filters, include a free background removal and virtual green backdrop
 - [GRVYDEV/Project-Lightspeed](https://github.com/GRVYDEV/Project-Lightspeed) - A self contained OBS -&gt; FTL -&gt; WebRTC live streaming server. Comprised of 3 parts once configured anyone can achieve sub-second OBS to the browser livestreaming
 - [rome/tools](https://github.com/rome/tools) - Unified developer tools for JavaScript, TypeScript, and the web
 - [nikivdev/code](https://github.com/nikivdev/code) - 
@@ -1396,7 +1396,7 @@
 - [myspaghetti/macos-virtualbox](https://github.com/myspaghetti/macos-virtualbox) - Push-button installer of macOS Catalina, Mojave, and High Sierra guests in Virtualbox on x86 CPUs for Windows, Linux, and macOS
 - [Bilalh/shellmarks](https://github.com/Bilalh/shellmarks) - Directory bookmarks for the shell
 - [andsens/homeshick](https://github.com/andsens/homeshick) - git dotfiles synchronizer written in bash
-- [Gogh-Co/Gogh](https://github.com/Gogh-Co/Gogh) - Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal, Tilix, and XFCE4 Terminal also compatible with iTerm on macOS. (https://gogh-co.githu
+- [Gogh-Co/Gogh](https://github.com/Gogh-Co/Gogh) - Color schemes for terminal emulators on Linux and macOS, including GNOME Terminal, Konsole, Alacritty, kitty, Ghostty, WezTerm and iTerm2. Browse them at https://gogh.website/
 - [agarrharr/awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) - 🖥 📊 🕹 🛠 A curated list of command line apps
 - [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) - JetBrains Mono – the free and open-source typeface for developers
 - [mathiasbynens/dotfiles](https://github.com/mathiasbynens/dotfiles) - :wrench: .files, including ~/.macos — sensible hacker defaults for macOS
@@ -1465,7 +1465,7 @@
 - [ashchan/safarikai](https://github.com/ashchan/safarikai) - Safari extension for translating Japanese words.
 - [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) - Move and resize windows on macOS with keyboard shortcuts and snap areas
 - [nchudleigh/vimac](https://github.com/nchudleigh/vimac) - Productive macOS keyboard-driven navigation
-- [gechr/WhichSpace](https://github.com/gechr/WhichSpace) - 🔢 Menu bar utility for viewing and switching Spaces (macOS 14.0+)
+- [gechr/WhichSpace](https://github.com/gechr/WhichSpace) - 🔢 Menu bar utility for managing Spaces (macOS 14.0+)
 - [minh-ton/Control-Center](https://github.com/minh-ton/Control-Center) - A replica of the Big Sur Control Center for macOS 10.12 - 10.15.
 - [kaishin/github-notifications-bitbar](https://github.com/kaishin/github-notifications-bitbar) - A bitbar plugin to show GitHub notifications directly in the macOS menu bar.
 - [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) - Apple TV Aerial Screensaver for Mac
@@ -1549,7 +1549,7 @@
 - [flyhero/antumi](https://github.com/flyhero/antumi) - 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.
 - [leemysw/yovoice](https://github.com/leemysw/yovoice) - Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
-- [fanchenggang/Davflare](https://github.com/fanchenggang/Davflare) - Self-hosted cloud drive on Cloudflare R2 — web file manager + WebDAV, with chunked uploads, expiring share links, trash, thumbnails, search & API keys. | 基于 Cloudflare R2 的免费私有云盘：Web 文件管理 + WebDAV 服务，
+- [fanchenggang/Davflare](https://github.com/fanchenggang/Davflare) - Self-hosted cloud drive on Cloudflare Workers + R2 or Docker + S3. Share files, sync Obsidian notes over WebDAV, and manage bookmarks. | 自托管私有云盘，支持文件分享、WebDAV 挂载、Obsidian 同步与发布、浏览器书签管理。
 - [PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft) - PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading t
 - [bewcloud/bewcloud](https://github.com/bewcloud/bewcloud) - A simpler alternative to Nextcloud and ownCloud, built with TypeScript and Deno. 🦕
 - [VoidLumi/PicImpact](https://github.com/VoidLumi/PicImpact) - 自部署的摄影作品网站，支持多种功能特性。PicImpact，分享你和世界！
