@@ -251,6 +251,7 @@
 - [termux](#termux)
 - [testing](#testing)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [tui](#tui)
 - [twitter](#twitter)
 - [typescript](#typescript)
@@ -1822,7 +1823,7 @@
 - [Caldis/Mos](https://github.com/Caldis/Mos) - 一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS
 - [Pictarine/macos-snippets](https://github.com/Pictarine/macos-snippets) - Snip is a lightweight snippets manager app for macOS
 - [hoffstadt/DearPyGui](https://github.com/hoffstadt/DearPyGui) - Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with minimal dependencies
-- [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - Community guide to securing and improving privacy on macOS.
+- [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - Community guide to improving security and privacy on macOS
 - [vegardinho/alfred_bluetooth_controller](https://github.com/vegardinho/alfred_bluetooth_controller) - Alfred workflow for managing bluetooth settings and -connections
 - [gechr/WhichSpace](https://github.com/gechr/WhichSpace) - 🔢 Menu bar utility for managing Spaces (macOS 14.0+)
 - [qubist/mirrorboard-mac](https://github.com/qubist/mirrorboard-mac) - Intuitive one-handed typing on macOS by mirroring the keyboard while spacebar is held
@@ -2382,7 +2383,7 @@
 - [mapbox/github-org-browser](https://github.com/mapbox/github-org-browser) - List public repos of a GitHub organization, with sorting and search
 - [nikhita/github-contrib](https://github.com/nikhita/github-contrib) - Generate a list of PRs and Issues you contributed across all repos in an org :rocket:
 - [holzschu/a-Shell-commands](https://github.com/holzschu/a-Shell-commands) - shell commands, pre-compiled to webAssembly, ready to use in a-Shell
-- [nhtua/greencam](https://github.com/nhtua/greencam) - A virtual webcam source with rich interactive features and filters, include a free background removal and virtual green backdrop
+- [nhtua/greencam](https://github.com/nhtua/greencam) - Virtual webcam source with filters, free background removal, and a virtual green backdrop.
 - [timdown/rangy](https://github.com/timdown/rangy) - A cross-browser JavaScript range and selection library.
 - [RokasUrbelis/docker-wine-linux](https://github.com/RokasUrbelis/docker-wine-linux) - :boom::whale::fire:Linux运行wine应用(QQ/微信/百度网盘/TIM/迅雷极速版/Foxmail等)，适用于所有发行版------- Best wine-QQ/TIM/Wechat for all Linux distros
 - [andrewodri/iphone-to-macos-camera](https://github.com/andrewodri/iphone-to-macos-camera) - Use your iPhone as webcam/camera in macOS
@@ -2971,7 +2972,7 @@
 - [StevenBlack/hosts](https://github.com/StevenBlack/hosts) - 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.
 - [arkenfox/user.js](https://github.com/arkenfox/user.js) - Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening
 - [TheCreeper/PrivacyFox](https://github.com/TheCreeper/PrivacyFox) - PrivacyFox tweaks various preferences in Firefox in order to enhance the privacy of users; it will also try to enforce these changes to maintain your privacy online.
-- [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - Community guide to securing and improving privacy on macOS.
+- [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - Community guide to improving security and privacy on macOS
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - A list of Free Software network services and web applications which can be hosted on your own servers
 - [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ads & trackers blocking DNS server
 - [pyllyukko/user.js](https://github.com/pyllyukko/user.js) - user.js -- Firefox configuration hardening
@@ -3286,7 +3287,7 @@
 - [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) - Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.
 - [StevenBlack/hosts](https://github.com/StevenBlack/hosts) - 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.
 - [arkenfox/user.js](https://github.com/arkenfox/user.js) - Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening
-- [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - Community guide to securing and improving privacy on macOS.
+- [drduh/macOS-Security-and-Privacy-Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - Community guide to improving security and privacy on macOS
 - [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) - Protect your SSH keys with your Mac's Secure Enclave
 - [pyllyukko/user.js](https://github.com/pyllyukko/user.js) - user.js -- Firefox configuration hardening
 
@@ -3541,6 +3542,12 @@
 - [EveningStudy/books-plus](https://github.com/EveningStudy/books-plus) - 与 Apple Books 同步的 Windows / macOS 阅读器，支持云端书库、阅读进度、笔记、朗读与桌面字幕。A Windows/macOS reader that syncs with Apple Books, with cloud libraries, reading progress, notes, read-aloud and desktop subtitles.
 - [leemysw/yovoice](https://github.com/leemysw/yovoice) - Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.
 - [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) - 1 min voice data can also be used to train a good TTS model! (few shot voice cloning)
+
+## tiktok 
+
+- [Chiiz0/Stateside](https://github.com/Chiiz0/Stateside) - 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)
+- [geektao1024/social-media-image-sizes](https://github.com/geektao1024/social-media-image-sizes) - Social media image sizes with safe zones and upload limits: JSON, npm package, agent skill and MCP server. Data CC BY 4.0.
+- [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) - 🧡 Everything is RSSible
 
 ## tui 
 
