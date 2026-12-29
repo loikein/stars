@@ -303,7 +303,7 @@
 
 ## ai 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [zguiyang/gloaming-reader](https://github.com/zguiyang/gloaming-reader) - AI-native English reading environment — upload your own EPUB, look up and translate in place, and keep reading with calm contextual AI.
 - [t8y2/dbx](https://github.com/t8y2/dbx) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
@@ -339,7 +339,7 @@
 
 ## algorithms 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) - Crack LeetCode, not only how, but also why.
 - [halfrost/Halfrost-Field](https://github.com/halfrost/Halfrost-Field) - ✍🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记
 
@@ -537,11 +537,11 @@
 
 ## chatgpt 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [Chiiz0/Stateside](https://github.com/Chiiz0/Stateside) - 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)
 - [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) - 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是
 - [Voine/ChatWaifu_Mobile](https://github.com/Voine/ChatWaifu_Mobile) - 移动版二次元 AI 老婆聊天器
-- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 平台的翻译和 OCR 软件。
+- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 菜单栏 AI 翻译与 OCR 软件 | macOS menu bar app for AI translation & OCR
 
 ## chrome 
 
@@ -598,9 +598,10 @@
 
 ## claude 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [oshinop/claudette](https://github.com/oshinop/claudette) - A drop-in Claude Code runs on your remote machine over ssh, its tools work on your local files.
 - [Chiiz0/Stateside](https://github.com/Chiiz0/Stateside) - 美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)
+- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 菜单栏 AI 翻译与 OCR 软件 | macOS menu bar app for AI translation & OCR
 
 ## claude-code 
 
@@ -695,7 +696,7 @@
 
 ## computer-science 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [HarryDulaney/intro-to-java-programming](https://github.com/HarryDulaney/intro-to-java-programming) - Solutions to Introduction to Java Programming by Y. Daniel Liang. 10th Edition
 - [Future-Scholars/paperlib](https://github.com/Future-Scholars/paperlib) - An open-source academic paper management tool.
 - [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) - Crack LeetCode, not only how, but also why.
@@ -971,7 +972,7 @@
 
 ## education 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) - 24 Lessons, 12 Weeks, Get Started as a Web Developer
 - [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
 - [processing/p5.js](https://github.com/processing/p5.js) - p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processin
@@ -980,7 +981,7 @@
 ## electron 
 
 - [EveningStudy/books-plus](https://github.com/EveningStudy/books-plus) - 与 Apple Books 同步的 Windows / macOS 阅读器，支持云端书库、阅读进度、笔记、朗读与桌面字幕。A Windows/macOS reader that syncs with Apple Books, with cloud libraries, reading progress, notes, read-aloud and desktop subtitles.
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [Toinane/colorpicker](https://github.com/Toinane/colorpicker) - Your powerful toolkit for mastering colors.
 - [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) - Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时
 - [PapilotAI/papilot](https://github.com/PapilotAI/papilot) - Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.
@@ -1095,7 +1096,6 @@
 - [NaivG/bilimusic](https://github.com/NaivG/bilimusic) - 跨平台的哔哩哔哩音乐播放器
 - [libnativeapi/nativeapi](https://github.com/libnativeapi/nativeapi) - Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core.
 - [Predidit/Kazumi](https://github.com/Predidit/Kazumi) - 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。
-- [0x696c757a696f/lumtub](https://github.com/0x696c757a696f/lumtub) - Cross-platform YouTube client with mpv playback, local recommendations, bilingual subtitles and live danmaku.
 - [dkhamsing/open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) - :iphone: Collaborative List of Open-Source iOS Apps
 
 ## font 
@@ -1631,11 +1631,11 @@
 
 ## learn-to-code 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 
 ## learning 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [antontarasenko/awesome-economics](https://github.com/antontarasenko/awesome-economics) - A curated collection of links for economists
 - [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) - 24 Lessons, 12 Weeks, Get Started as a Web Developer
 - [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
@@ -1706,6 +1706,7 @@
 - [hotic/acpira](https://github.com/hotic/acpira) - A native, self-extending workbench for coding agents. Built in Rust on ACP.
 - [guregodevo/memdoor](https://github.com/guregodevo/memdoor) - Open Coding agent. Frontier results
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
+- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 菜单栏 AI 翻译与 OCR 软件 | macOS menu bar app for AI translation & OCR
 - [halfrost/Halfrost-Field](https://github.com/halfrost/Halfrost-Field) - ✍🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记
 
 ## localization 
@@ -1760,7 +1761,7 @@
 - [EveningStudy/books-plus](https://github.com/EveningStudy/books-plus) - 与 Apple Books 同步的 Windows / macOS 阅读器，支持云端书库、阅读进度、笔记、朗读与桌面字幕。A Windows/macOS reader that syncs with Apple Books, with cloud libraries, reading progress, notes, read-aloud and desktop subtitles.
 - [seg6/underlay](https://github.com/seg6/underlay) - Linux on your Mac, in one app
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [abcdlsj/quiet](https://github.com/abcdlsj/quiet) - Local-first Markdown writing & knowledge app for macOS and iOS — thread notes, nested pages, FTS5 search & R2 sync.
 - [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (v1.10.0, 448 KB–2.1 MB, macOS/Win/Linux/UOS)｜官网 kurocat.cc：纯原生桌面打字猫、145+ 皮肤与 11 插件
@@ -1843,7 +1844,7 @@
 - [heysaik/Wonderful-Tools-Screensaver](https://github.com/heysaik/Wonderful-Tools-Screensaver) - A screensaver for macOS based on Apple's September Event 2019 opening video- Wonderful Tools
 - [seemoo-lab/opendrop](https://github.com/seemoo-lab/opendrop) - An open Apple AirDrop implementation written in Python
 - [thompsonate/Shifty](https://github.com/thompsonate/Shifty) - ☀️ A macOS menu bar app that gives you more control over Night Shift.
-- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 平台的翻译和 OCR 软件。
+- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 菜单栏 AI 翻译与 OCR 软件 | macOS menu bar app for AI translation & OCR
 - [mohamed-arradi/AirpodsBattery-Monitor-For-Mac](https://github.com/mohamed-arradi/AirpodsBattery-Monitor-For-Mac) - Your AirPods Battery levels at your status bar | MacOS | Widget
 - [sunnyyoung/Suohai](https://github.com/sunnyyoung/Suohai) - Audio input/output source lock/switcher for macOS.
 - [wulkano/Kap](https://github.com/wulkano/Kap) - An open-source screen recorder built with web technology
@@ -2136,7 +2137,7 @@
 ## open-source 
 
 - [KorwinTeo/OpenBento](https://github.com/KorwinTeo/OpenBento) - Open-source self-hosted Bento-grid personal homepage with 25+ interactive widgets & visual editor. 开源可自托管的 Bento 风格个人主页，内置 25+ 交互式卡片与可视化拖拽编辑。
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat (kurocat.cc) — Free open-source native 2.5D desktop typing cat & OBS overlay (v1.10.0, 448 KB–2.1 MB, macOS/Win/Linux/UOS)｜官网 kurocat.cc：纯原生桌面打字猫、145+ 皮肤与 11 插件
 - [afeibukaixin/Lyrics-Plus](https://github.com/afeibukaixin/Lyrics-Plus) - An open-source, customizable macOS Lyrics Companion｜支持桌面歌词、菜单栏歌词、歌词窗口与 Dynamic Island，兼容 Apple Music、Spotify 及系统媒体播放器。
 - [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) - Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, j
@@ -2155,7 +2156,7 @@
 ## openai 
 
 - [IainKay/ram-altman](https://github.com/IainKay/ram-altman) - Monitors your RAM and reports any "quite terrible" unused capacity directly to the CEO of OpenAI.
-- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 平台的翻译和 OCR 软件。
+- [ripperhe/Bob](https://github.com/ripperhe/Bob) - Bob 是一款 macOS 菜单栏 AI 翻译与 OCR 软件 | macOS menu bar app for AI translation & OCR
 
 ## opencv 
 
@@ -3001,7 +3002,7 @@
 
 ## programming 
 
-- [lhz56/bento](https://github.com/lhz56/bento) - Ask anything, get a lesson you can run. Paste any GitHub repo, get its blueprint. Free Mac app that uses the Claude, ChatGPT, Gemini or Copilot plan you already have.
+- [lhz56/bento](https://github.com/lhz56/bento) - Take apart the things you use every day and see how they really work. Free and open source, in your browser.
 - [iggredible/Learn-Vim](https://github.com/iggredible/Learn-Vim) - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
 - [learnbyexample/scripting_course](https://github.com/learnbyexample/scripting_course) - :notebook: Books, reference guides and resources on Regular Expressions, CLI one-liners, Scripting Languages and Vim.
 - [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
