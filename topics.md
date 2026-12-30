@@ -1610,6 +1610,7 @@
 ## latex 
 
 - [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.15 replacement in safe Rust. 67 input and 86 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
+- [wasabihu/claimcite](https://github.com/wasabihu/claimcite) - Check that every citation in a document is real, matches what the text says, and contains the quoted words. 逐条核查引用：文献是否存在、是否对得上、引文是否出自原文。
 - [kevinraymond/florilegium](https://github.com/kevinraymond/florilegium) - Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.
 - [PapilotAI/papilot](https://github.com/PapilotAI/papilot) - Next-Generation AI LaTeX Editor: annotate the PDF, review typeset diffs, and live-sync with Overleaf. Works with Claude Code, Codex, Cursor, Copilot and more.
 - [yamlresume/yamlresume](https://github.com/yamlresume/yamlresume) - Resumes as code in YAML, brought to you with ❤️ by PPResume.
@@ -2384,7 +2385,7 @@
 - [mapbox/github-org-browser](https://github.com/mapbox/github-org-browser) - List public repos of a GitHub organization, with sorting and search
 - [nikhita/github-contrib](https://github.com/nikhita/github-contrib) - Generate a list of PRs and Issues you contributed across all repos in an org :rocket:
 - [holzschu/a-Shell-commands](https://github.com/holzschu/a-Shell-commands) - shell commands, pre-compiled to webAssembly, ready to use in a-Shell
-- [nhtua/greencam](https://github.com/nhtua/greencam) - Virtual webcam source with filters, free background removal, and a virtual green backdrop.
+- [nhtua/greencam](https://github.com/nhtua/greencam) - Virtual webcam source with filters, live effects, interactive animation, free background removal, and a virtual green backdrop.
 - [timdown/rangy](https://github.com/timdown/rangy) - A cross-browser JavaScript range and selection library.
 - [RokasUrbelis/docker-wine-linux](https://github.com/RokasUrbelis/docker-wine-linux) - :boom::whale::fire:Linux运行wine应用(QQ/微信/百度网盘/TIM/迅雷极速版/Foxmail等)，适用于所有发行版------- Best wine-QQ/TIM/Wechat for all Linux distros
 - [andrewodri/iphone-to-macos-camera](https://github.com/andrewodri/iphone-to-macos-camera) - Use your iPhone as webcam/camera in macOS
