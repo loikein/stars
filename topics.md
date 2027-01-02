@@ -429,7 +429,6 @@
 - [bestony/self-hosted-action-runner](https://github.com/bestony/self-hosted-action-runner) - ⚡ Production-ready Docker & Podman GitHub Actions self-hosted runner. Features one-line installer, multi-repo/multi-runner support, DooD workflows,     integrated Actions Cache Server, multi-arch (amd
 - [priyank-vaghela/Awesome-Bookmarklets](https://github.com/priyank-vaghela/Awesome-Bookmarklets) - A curated collection of awesome bookmarklets! 🚀
 - [ashfinal/awesome-hammerspoon](https://github.com/ashfinal/awesome-hammerspoon) - awesome configuration for Hammerspoon.
-- [ariya/phantomjs](https://github.com/ariya/phantomjs) - Scriptable Headless Browser
 - [tanin47/programmable-tooltip](https://github.com/tanin47/programmable-tooltip) - Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.
 - [microsoft/playwright](https://github.com/microsoft/playwright) - Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 - [suliveevil/My-AppleScript](https://github.com/suliveevil/My-AppleScript) - My AppleScript Scripts
@@ -1308,6 +1307,7 @@
 ## home-assistant 
 
 - [nesror/Droid-Containers](https://github.com/nesror/Droid-Containers) - Pull Docker images and run them in user-space containers right on your Android device
+- [jacklandrin/OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - 👑 The all-in-one macOS menu bar companion: customizable controls, system monitor, AI Agent, Shortcuts, widgets, remote control, and more.
 
 ## homebrew 
 
@@ -2638,6 +2638,7 @@
 - [ttscoff/popclipextensions](https://github.com/ttscoff/popclipextensions) - Brett's PopClip Extensions
 - [hantuzun/hr-code](https://github.com/hantuzun/hr-code) - Human Response Code: Designed to be recognized by humans and OCR. Encodes all valid URL characters to images.
 - [joshwcomeau/use-sound](https://github.com/joshwcomeau/use-sound) - A React Hook for playing sound effects
+- [ariya/phantomjs](https://github.com/ariya/phantomjs) - Headless web browser
 - [darlinghq/darling](https://github.com/darlinghq/darling) - Darwin/macOS emulation layer for Linux
 - [toddwschneider/nyc-subway-turnstile-data](https://github.com/toddwschneider/nyc-subway-turnstile-data) - NYC Subway Turnstile Data
 - [iainc/iA-Writer-Templates](https://github.com/iainc/iA-Writer-Templates) - Preview, create PDFs, and print documents in your own style with templates in iA Writer.
